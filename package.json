@@ -1,0 +1,38 @@
+{
+  "name": "epbs-company-profile",
+  "version": "0.1.0",
+  "description": "EPBS trilingual static company profile",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "packageManager": "pnpm@12.9.1",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "next": "^16.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "^16.1.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.7.4"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

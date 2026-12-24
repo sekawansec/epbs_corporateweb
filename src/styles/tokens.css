@@ -1,0 +1,48 @@
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--text);
+  --color-muted: var(--muted-text);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-overlay: var(--dark-overlay);
+  --color-focus: var(--focus-indicator);
+  --font-heading: var(--font-manrope);
+  --font-body: var(--font-inter);
+  --radius-sm: 4px;
+}
+:root {
+  --forest-green: #17382e;
+  --charcoal: #191f1d;
+  --warm-ivory: #f5f3ef;
+  --white: #fff;
+  --emerald: #39b36b;
+  --stone-gray: #a7aaa4;
+  --background: var(--warm-ivory);
+  --surface: var(--white);
+  --text: var(--charcoal);
+  --muted-text: #526058;
+  --primary: var(--forest-green);
+  --accent: var(--emerald);
+  --border: #c9cec7;
+  --dark-overlay: rgb(25 31 29 / 72%);
+  --focus-indicator: #246a43;
+  --content-width: 1280px;
+  --page-gutter: 20px;
+  --section-space: clamp(64px, 8vw, 88px);
+  --motion-fast: 200ms;
+  --motion-normal: 450ms;
+  --motion-reveal: 900ms;
+}
+@media (min-width: 768px) {
+  :root {
+    --page-gutter: clamp(32px, 4vw, 40px);
+  }
+}
+@media (min-width: 1200px) {
+  :root {
+    --page-gutter: clamp(64px, 5vw, 80px);
+    --section-space: clamp(112px, 9vw, 152px);
+  }
+}

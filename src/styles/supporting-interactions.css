@@ -1,0 +1,302 @@
+/* Motion is scoped to the supporting-page root and opted-in previews. */
+[data-support-motion] :is(.editorial-frame, .portfolio-preview) img {
+  scale: calc(var(--image-zoom, 1) * var(--image-overscan, 1));
+}
+[data-support-motion]
+  :is(.support-contact-cta .button, .about-closing .button) {
+  transition:
+    background-color var(--motion-fast),
+    color var(--motion-fast),
+    border-color var(--motion-fast),
+    scale var(--motion-fast);
+}
+
+[data-support-motion]
+  :is(.button, .portfolio-preview, .gallery-thumbnail):active,
+.lightbox[data-preview-motion] .icon-button:active {
+  scale: 0.98;
+}
+
+[data-support-motion]
+  :is(
+    .button,
+    .text-link,
+    .editorial-jump,
+    .expertise-portfolio a,
+    .support-contact-methods a,
+    .support-social
+  )
+  svg,
+.lightbox[data-preview-motion] .icon-button svg {
+  transition: translate var(--motion-fast);
+}
+
+[data-support-motion]
+  :is(
+    .button,
+    .editorial-jump,
+    .expertise-portfolio a,
+    .support-contact-methods a,
+    .support-social
+  ):is(:hover, :focus-visible)
+  svg:last-child {
+  translate: 3px -3px;
+}
+
+[data-support-motion]
+  .editorial-jump:is(:hover, :focus-visible)
+  svg:last-child {
+  translate: 0 4px;
+}
+
+[data-support-motion] .text-link svg {
+  transform: none;
+}
+
+[data-support-motion] .text-link:is(:hover, :focus-visible) svg {
+  translate: 4px -3px;
+}
+
+[data-support-motion] .text-link > span {
+  border-color: transparent;
+  background: linear-gradient(currentColor, currentColor) left bottom / 58% 1px
+    no-repeat;
+  transition: background-size var(--motion-fast);
+}
+
+[data-support-motion] .text-link:is(:hover, :focus-visible) > span {
+  background-size: 100% 1px;
+}
+
+[data-support-motion]
+  :is(.expertise-entry-copy .text-link, .detail-links .text-link)
+  > span {
+  background-size: 100% 1px;
+}
+
+[data-support-motion] .detail-links > li,
+.expertise-entries > li,
+.portfolio-item-copy {
+  transition:
+    background-color var(--motion-fast),
+    border-color var(--motion-fast);
+}
+
+[data-support-motion] .detail-links > li:focus-within,
+.expertise-entries > li:focus-within {
+  border-color: var(--primary);
+}
+
+.portfolio-item:focus-within .portfolio-item-copy {
+  border-color: var(--primary);
+}
+
+[data-support-motion]
+  :is(
+    .about-field .editorial-frame,
+    .about-team .editorial-frame,
+    .expertise-entries .editorial-frame,
+    .project-detail .detail-related .editorial-frame
+  )
+  img {
+  transition: scale var(--motion-normal);
+}
+
+[data-support-motion] .expertise-entries > li:focus-within img,
+[data-support-motion] .project-detail .detail-related:focus-within img {
+  scale: 1.035;
+}
+
+[data-support-motion] .portfolio-item .gallery-expand {
+  transition:
+    translate var(--motion-fast),
+    background-color var(--motion-fast);
+}
+
+[data-support-motion] .portfolio-item:focus-within .gallery-expand {
+  translate: -3px -3px;
+  background: var(--charcoal);
+}
+
+[data-support-motion] .portfolio-item-copy h2,
+.expertise-entry-copy h3 {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+[data-support-motion] .portfolio-item:focus-within .portfolio-item-copy h2,
+[data-support-motion] .expertise-entries > li:focus-within h3 {
+  text-decoration-line: underline;
+}
+
+[data-support-motion='contact'] .support-contact-methods article > svg {
+  transition:
+    color var(--motion-fast),
+    scale var(--motion-fast);
+}
+
+[data-support-motion='contact']
+  .support-contact-methods
+  article:focus-within
+  > svg {
+  scale: 1.1;
+}
+
+[data-support-motion]
+  :is(
+    .about-statements > div,
+    .about-value-rows li,
+    .expertise-entries > li,
+    .expertise-process li,
+    .numbered-scope li,
+    .detail-facts > div
+  ) {
+  position: relative;
+}
+
+[data-support-motion]
+  :is(
+    .about-statements > div,
+    .about-value-rows li,
+    .expertise-entries > li,
+    .expertise-process li,
+    .numbered-scope li,
+    .detail-facts > div
+  )::after {
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 1px;
+  pointer-events: none;
+  background: var(--primary);
+  transform: scaleX(var(--rule-progress, 0));
+  transform-origin: left;
+  content: '';
+}
+
+[data-support-motion] .about-statements > div::after {
+  background: var(--accent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-support-motion] :is(.expertise-entries > li, .detail-links > li):hover {
+    border-color: var(--primary);
+  }
+
+  [data-support-motion] .portfolio-item:hover .portfolio-item-copy {
+    border-color: var(--primary);
+  }
+
+  [data-support-motion]
+    :is(
+      .about-field .editorial-media,
+      .about-team .editorial-media,
+      .expertise-entries > li,
+      .project-detail .detail-related
+    ):hover
+    .editorial-frame
+    img {
+    scale: 1.035;
+  }
+
+  [data-support-motion] .portfolio-item:hover .gallery-expand {
+    translate: -3px -3px;
+    background: var(--charcoal);
+  }
+
+  [data-support-motion] .portfolio-item:hover .portfolio-item-copy h2,
+  [data-support-motion] .expertise-entries > li:hover h3 {
+    text-decoration-line: underline;
+  }
+
+  [data-support-motion] .about-value-rows li:hover {
+    background: var(--background);
+  }
+
+  [data-support-motion='contact'] .support-contact-methods article:hover > svg {
+    scale: 1.1;
+  }
+}
+
+@media (min-width: 1100px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-motion-desktop]
+    :is(.about-story-media, .expertise-opening)
+    .editorial-frame
+    img {
+    --image-overscan: 1.035;
+    translate: 0 var(--image-pan, 0%);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox[data-preview-motion][open] {
+    transition:
+      opacity 220ms ease,
+      transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .lightbox[data-preview-motion]::backdrop {
+    transition: opacity 220ms ease;
+  }
+
+  .lightbox[data-preview-motion][data-closing] {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+
+  .lightbox[data-preview-motion][data-closing]::backdrop {
+    opacity: 0;
+  }
+
+  @starting-style {
+    .lightbox[data-preview-motion][open] {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+
+    .lightbox[data-preview-motion][open]::backdrop {
+      opacity: 0;
+    }
+  }
+
+  .lightbox[data-preview-motion] .lightbox-media > :is(img, .image-fallback) {
+    animation: gallery-enter 390ms ease-out;
+  }
+
+  .lightbox[data-preview-motion] figcaption {
+    animation: gallery-enter 260ms ease-out;
+  }
+}
+
+.lightbox[data-preview-motion] .icon-button {
+  transition:
+    border-color var(--motion-fast),
+    background-color var(--motion-fast),
+    scale var(--motion-fast);
+}
+
+.lightbox[data-preview-motion] .icon-button:is(:hover, :focus-visible) {
+  background: var(--surface);
+}
+
+.lightbox[data-preview-motion]
+  .lightbox-controls
+  .icon-button:first-child:is(:hover, :focus-visible)
+  svg {
+  translate: -3px;
+}
+
+.lightbox[data-preview-motion]
+  .lightbox-controls
+  .icon-button:last-child:is(:hover, :focus-visible)
+  svg {
+  translate: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-support-motion] :is(a, button, img, svg),
+  [data-support-motion] .portfolio-item .gallery-expand,
+  .lightbox[data-preview-motion] :is(.icon-button, svg) {
+    scale: none !important;
+    translate: none !important;
+  }
+}

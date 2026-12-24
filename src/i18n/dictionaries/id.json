@@ -1,0 +1,183 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "expertise": "Keahlian",
+    "projects": "Proyek",
+    "contact": "Kontak"
+  },
+  "navigation": "Navigasi utama",
+  "language": "Pilih bahasa",
+  "skip": "Langsung ke konten",
+  "foundation": "Fase 01 · Fondasi pengembangan",
+  "hero": {
+    "eyebrow": "EPBS / Konstruksi industri",
+    "title": "Fondasi untuk langkah berikutnya.",
+    "description": "PT. Empat Putra Berlian Sejahtera. Kenali perusahaan, keahlian, dan referensi proyek kami.",
+    "cta": "Jelajahi EPBS",
+    "media": "Ilustrasi pengembangan · Menunggu foto proyek yang disetujui"
+  },
+  "pages": {
+    "about": {
+      "title": "Berawal dari fondasi yang jelas.",
+      "description": "PT. Empat Putra Berlian Sejahtera (EPBS). Profil perusahaan, tim, dan kredensial terverifikasi akan ditambahkan setelah persetujuan editorial."
+    },
+    "expertise": {
+      "title": "Konstruksi industri.",
+      "description": "Lingkup layanan dan kemampuan teknis menunggu verifikasi EPBS."
+    },
+    "projects": {
+      "title": "Referensi proyek.",
+      "description": "Entri referensi draf dari brief. Hubungan proyek, deskripsi, dan foto memerlukan verifikasi."
+    },
+    "contact": {
+      "title": "Mulai percakapan.",
+      "description": "Alamat, email, dan nomor telepon terverifikasi akan ditambahkan setelah persetujuan EPBS."
+    }
+  },
+  "draft": "Draf · Belum diverifikasi",
+  "back": "Semua proyek",
+  "pending": "Menunggu konten yang disetujui.",
+  "ui": {
+    "openMenu": "Buka navigasi",
+    "closeMenu": "Tutup navigasi",
+    "breadcrumb": "Jejak navigasi",
+    "viewProject": "Lihat proyek",
+    "categoryPending": "Kategori menunggu verifikasi",
+    "openImage": "Buka gambar",
+    "closeGallery": "Tutup galeri",
+    "previousImage": "Gambar sebelumnya",
+    "nextImage": "Gambar berikutnya",
+    "gallery": "Galeri gambar",
+    "imageCount": "Gambar {current} dari {total}",
+    "contactUs": "Hubungi Kami",
+    "telephone": "Telepon",
+    "whatsapp": "WhatsApp",
+    "telephoneFallback": "Pertanyaan melalui telepon — kunjungi halaman kontak",
+    "whatsappFallback": "Pertanyaan melalui WhatsApp — kunjungi halaman kontak",
+    "galleryInstructions": "Gunakan tombol panah atau geser mendatar untuk menjelajah. Escape menutup galeri.",
+    "projectPreview": "Pratinjau proyek"
+  },
+  "footer": {
+    "intro": "PT. Empat Putra Berlian Sejahtera. Kenali perusahaan, keahlian konstruksi industri, dan referensi proyek kami.",
+    "explore": "Jelajahi",
+    "contactPending": "Detail kontak terverifikasi akan diterbitkan setelah persetujuan EPBS.",
+    "instagram": "Instagram",
+    "instagramPending": "Akun Instagram resmi menunggu verifikasi.",
+    "rights": "Hak cipta dilindungi."
+  },
+  "preview": {
+    "eyebrow": "Khusus pengembangan / UI bersama",
+    "title": "Sistem desain dalam konteks.",
+    "description": "Referensi komponen bersama. Bagian ini tidak disertakan dalam ekspor produksi.",
+    "palette": "Palet merek",
+    "colors": [
+      "Hijau hutan",
+      "Arang",
+      "Gading hangat",
+      "Putih",
+      "Zamrud",
+      "Abu batu"
+    ],
+    "typography": "Tipografi",
+    "sample": "Ruang. Struktur. Tujuan.",
+    "body": "Ruang yang lapang, hierarki yang jelas, dan ritme arsitektural.",
+    "caption": "Keterangan / Gambar dan detail pendukung",
+    "buttons": "Tindakan",
+    "primary": "Utama",
+    "secondary": "Sekunder",
+    "outline": "Garis luar",
+    "text": "Tautan teks",
+    "project": "Kartu proyek",
+    "gallery": "Media dan galeri"
+  },
+  "projectCategories": {
+    "industrial-construction": "Konstruksi industri",
+    "commercial-construction": "Konstruksi komersial",
+    "property-development": "Pengembangan properti"
+  },
+  "supporting": {
+    "common": {
+      "illustration": "Ilustrasi pengembangan · Menunggu foto yang disetujui",
+      "pending": "Informasi menunggu persetujuan",
+      "pendingBody": "Bagian ini akan dilengkapi setelah konten terverifikasi tersedia.",
+      "development": "Pratinjau pengembangan · Konten belum diverifikasi",
+      "ctaTitle": "Titik awal yang jelas.",
+      "ctaBody": "Sampaikan kebutuhan konstruksi Anda. Saluran kontak terverifikasi sedang dipersiapkan.",
+      "ctaAction": "Hubungi EPBS",
+      "viewAll": "Lihat semua proyek",
+      "viewProfile": "Profil perusahaan"
+    },
+    "about": {
+      "title": "Kisah EPBS",
+      "intro": "Perusahaan konstruksi dari Mayong, Jepara, dengan rekam jejak pembangunan industri dan komersial.",
+      "overviewBody": "Berdiri pada 2018, PT. Empat Putra Berlian Sejahtera adalah perusahaan konstruksi dan pengembangan dari Mayong, Jepara. Profil perusahaan mencatat pembangunan dan perluasan pabrik hingga pembangunan rumah toko.",
+      "story": "Baca kisah kami",
+      "vision": "Visi",
+      "mission": "Misi",
+      "values": "Nilai perusahaan",
+      "identity": "Profil perusahaan",
+      "established": "Tahun berdiri",
+      "philosophy": "Visi dan misi",
+      "experience": "Rekam jejak pembangunan",
+      "base": "Basis perusahaan",
+      "journey": "Perjalanan perusahaan",
+      "foundation": "Awal perjalanan",
+      "experienceBody": "Dokumentasi EPBS mencakup pekerjaan di Jepara dan Klaten, termasuk pembangunan pabrik, perluasan pabrik, dan bangunan komersial.",
+      "field": "Di lokasi konstruksi",
+      "fieldBody": "Profil perusahaan memuat dokumentasi pekerjaan pembangunan dan perluasan pabrik, serta foto bangunan yang telah selesai.",
+      "closing": "Jelajahi pekerjaan EPBS",
+      "exploreExpertise": "Lihat kapabilitas"
+    },
+    "expertise": {
+      "title": "Pekerjaan konstruksi EPBS",
+      "intro": "Pembangunan pabrik, perluasan fasilitas industri, dan bangunan komersial yang tercatat dalam portofolio EPBS.",
+      "introductionBody": "Telusuri setiap bidang pekerjaan, mulai dari fasilitas industri hingga rumah toko, beserta proyek yang mendokumentasikannya.",
+      "process": "Proses kerja",
+      "related": "Proyek terkait",
+      "scope": "Lingkup yang terdokumentasi",
+      "capabilities": "Kapabilitas konstruksi",
+      "viewCapability": "Lihat kapabilitas",
+      "overview": "Gambaran kapabilitas",
+      "relatedCapabilities": "Kapabilitas terkait"
+    },
+    "projects": {
+      "title": "Portofolio proyek",
+      "intro": "Pilihan pekerjaan EPBS yang terdokumentasi, dari pembangunan dan perluasan pabrik hingga bangunan komersial.",
+      "collection": "Galeri proyek",
+      "featured": "Proyek unggulan",
+      "empty": "Informasi proyek yang disetujui akan ditambahkan di sini."
+    },
+    "detail": {
+      "pendingTitle": "Informasi proyek sedang dipersiapkan.",
+      "pendingBody": "Referensi proyek ini menunggu verifikasi. Detail klien, lingkup, dan foto belum diterbitkan.",
+      "overview": "Ikhtisar proyek",
+      "information": "Informasi proyek",
+      "client": "Klien",
+      "location": "Lokasi",
+      "category": "Kategori",
+      "scope": "Lingkup pekerjaan",
+      "journey": "Perjalanan konstruksi",
+      "gallery": "Galeri proyek",
+      "outcome": "Hasil proyek",
+      "next": "Proyek berikutnya",
+      "galleryPreview": "Pratinjau media pengembangan",
+      "galleryPreviewBody": "Ilustrasi arsitektural ini menampilkan kontrol galeri. Ini bukan foto proyek ini."
+    },
+    "contact": {
+      "title": "Mari mulai percakapan.",
+      "intro": "Hubungi EPBS melalui saluran yang disetujui berikut.",
+      "methods": "Metode kontak",
+      "telephone": "Telepon",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "office": "Informasi kantor",
+      "location": "Lokasi kantor",
+      "directions": "Petunjuk arah",
+      "social": "Media sosial",
+      "instagram": "Instagram",
+      "pending": "Informasi kontak terverifikasi sedang dipersiapkan.",
+      "developmentPending": "Data kontak yang disetujui belum tersedia untuk metode ini. Tidak ada tautan yang diterbitkan."
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "expertise": "Expertise",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "navigation": "Main navigation",
+  "language": "Choose language",
+  "skip": "Skip to content",
+  "foundation": "Phase 01 · Development foundation",
+  "hero": {
+    "eyebrow": "EPBS / Industrial construction",
+    "title": "A foundation for what comes next.",
+    "description": "PT. Empat Putra Berlian Sejahtera. Discover our company, expertise and project references.",
+    "cta": "Explore EPBS",
+    "media": "Development illustration · Approved project photography pending"
+  },
+  "pages": {
+    "about": {
+      "title": "Built on a clear foundation.",
+      "description": "PT. Empat Putra Berlian Sejahtera (EPBS). The company story, team and verified credentials will be added after editorial approval."
+    },
+    "expertise": {
+      "title": "Industrial construction.",
+      "description": "Service scope and technical capabilities await EPBS verification."
+    },
+    "projects": {
+      "title": "Project references.",
+      "description": "Draft reference entries from the brief. Project relationships, descriptions and photography require verification."
+    },
+    "contact": {
+      "title": "Start a conversation.",
+      "description": "Verified address, email and telephone details will be added after EPBS approval."
+    }
+  },
+  "draft": "Draft · Unverified",
+  "back": "All projects",
+  "pending": "Approved content pending.",
+  "ui": {
+    "openMenu": "Open navigation",
+    "closeMenu": "Close navigation",
+    "breadcrumb": "Breadcrumb",
+    "viewProject": "View project",
+    "categoryPending": "Category pending verification",
+    "openImage": "Open image",
+    "closeGallery": "Close gallery",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "gallery": "Image gallery",
+    "imageCount": "Image {current} of {total}",
+    "contactUs": "Contact Us",
+    "telephone": "Telephone",
+    "whatsapp": "WhatsApp",
+    "telephoneFallback": "Telephone enquiries — visit contact page",
+    "whatsappFallback": "WhatsApp enquiries — visit contact page",
+    "galleryInstructions": "Use arrow keys or swipe horizontally to explore. Escape closes the gallery.",
+    "projectPreview": "Project preview"
+  },
+  "footer": {
+    "intro": "PT. Empat Putra Berlian Sejahtera. An introduction to our company, industrial construction expertise and project references.",
+    "explore": "Explore",
+    "contactPending": "Verified contact details will be published after EPBS approval.",
+    "instagram": "Instagram",
+    "instagramPending": "Official Instagram account pending verification.",
+    "rights": "All rights reserved."
+  },
+  "preview": {
+    "eyebrow": "Development only / Shared UI",
+    "title": "Design system in context.",
+    "description": "A working reference for the shared components. This section is omitted from production exports.",
+    "palette": "Brand palette",
+    "colors": [
+      "Forest green",
+      "Charcoal",
+      "Warm ivory",
+      "White",
+      "Emerald",
+      "Stone gray"
+    ],
+    "typography": "Typography",
+    "sample": "Space. Structure. Purpose.",
+    "body": "Generous space, clear hierarchy and an architectural rhythm.",
+    "caption": "Caption / Image and supporting detail",
+    "buttons": "Actions",
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "outline": "Outline",
+    "text": "Text link",
+    "project": "Project card",
+    "gallery": "Media and lightbox"
+  },
+  "projectCategories": {
+    "industrial-construction": "Industrial construction",
+    "commercial-construction": "Commercial construction",
+    "property-development": "Property development"
+  },
+  "supporting": {
+    "common": {
+      "illustration": "Development illustration · Approved photography pending",
+      "pending": "Information awaiting approval",
+      "pendingBody": "This section will be completed when verified content is supplied.",
+      "development": "Development preview · Unverified content",
+      "ctaTitle": "A clear starting point.",
+      "ctaBody": "Tell us about your construction requirements. Verified contact channels are being prepared.",
+      "ctaAction": "Contact EPBS",
+      "viewAll": "View all projects",
+      "viewProfile": "Company profile"
+    },
+    "about": {
+      "title": "The EPBS story",
+      "intro": "A construction company rooted in Mayong, Jepara, with documented work across industrial and commercial buildings.",
+      "overviewBody": "Founded in 2018, PT. Empat Putra Berlian Sejahtera is a construction and development company from Mayong, Jepara. Its company profile records projects ranging from factory buildings and factory expansions to commercial shophouses.",
+      "story": "Read our story",
+      "vision": "Vision",
+      "mission": "Mission",
+      "values": "Company values",
+      "identity": "Company profile",
+      "established": "Established",
+      "philosophy": "Vision and mission",
+      "experience": "A record of built work",
+      "base": "Company base",
+      "journey": "Company journey",
+      "foundation": "From the foundation",
+      "experienceBody": "EPBS’s documented work spans Jepara and Klaten, including factory construction, plant expansion, and commercial buildings.",
+      "field": "On the construction site",
+      "fieldBody": "The company profile follows work in progress on factory builds and an expansion, alongside photographs of completed buildings.",
+      "closing": "Explore what EPBS builds",
+      "exploreExpertise": "View capabilities"
+    },
+    "expertise": {
+      "title": "What EPBS builds",
+      "intro": "Factory construction, factory expansion, and commercial buildings documented in the EPBS portfolio.",
+      "introductionBody": "Explore each area of work, from industrial facilities to commercial shophouses, along with the projects that document it.",
+      "process": "Work process",
+      "related": "Related projects",
+      "scope": "Documented scope",
+      "capabilities": "Construction capabilities",
+      "viewCapability": "View capability",
+      "overview": "Capability overview",
+      "relatedCapabilities": "Related capabilities"
+    },
+    "projects": {
+      "title": "Project portfolio",
+      "intro": "A selection of documented EPBS work, from industrial construction and expansion to commercial buildings.",
+      "collection": "Project gallery",
+      "featured": "Featured project",
+      "empty": "Approved project information will be added here."
+    },
+    "detail": {
+      "pendingTitle": "Project information is being prepared.",
+      "pendingBody": "This project reference is awaiting verification. Client details, scope and photography are not published yet.",
+      "overview": "Project overview",
+      "information": "Project information",
+      "client": "Client",
+      "location": "Location",
+      "category": "Category",
+      "scope": "Scope of work",
+      "journey": "Construction journey",
+      "gallery": "Project gallery",
+      "outcome": "Project outcome",
+      "next": "Next project",
+      "galleryPreview": "Development media preview",
+      "galleryPreviewBody": "These architectural illustrations demonstrate gallery controls. They are not photographs of this project."
+    },
+    "contact": {
+      "title": "Let’s start a conversation.",
+      "intro": "Connect with EPBS through the approved channels below.",
+      "methods": "Contact methods",
+      "telephone": "Telephone",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "office": "Office information",
+      "location": "Office location",
+      "directions": "Get directions",
+      "social": "Social media",
+      "instagram": "Instagram",
+      "pending": "Verified contact information is being prepared.",
+      "developmentPending": "No approved contact data is configured for this method. No link is published."
+    }
+  }
+}

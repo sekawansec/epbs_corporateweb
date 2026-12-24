@@ -1,0 +1,176 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "expertise": "专业领域",
+    "projects": "项目",
+    "contact": "联系我们"
+  },
+  "navigation": "主导航",
+  "language": "选择语言",
+  "skip": "跳至正文",
+  "foundation": "第一阶段 · 开发基础",
+  "hero": {
+    "eyebrow": "EPBS / 工业建筑",
+    "title": "为下一步奠定基础。",
+    "description": "PT. Empat Putra Berlian Sejahtera。了解我们的公司、专业领域与项目参考。",
+    "cta": "了解 EPBS",
+    "media": "开发用插图 · 等待批准的项目照片"
+  },
+  "pages": {
+    "about": {
+      "title": "从清晰的基础开始。",
+      "description": "PT. Empat Putra Berlian Sejahtera（EPBS）。公司介绍、团队与已核实的资质将在编辑批准后添加。"
+    },
+    "expertise": {
+      "title": "工业建筑。",
+      "description": "服务范围与技术能力有待 EPBS 核实。"
+    },
+    "projects": {
+      "title": "项目参考。",
+      "description": "以下为简报中的参考草稿。项目合作关系、描述及照片均需核实。"
+    },
+    "contact": {
+      "title": "开启交流。",
+      "description": "经核实的地址、电子邮箱及电话号码将在 EPBS 批准后添加。"
+    }
+  },
+  "draft": "草稿 · 未核实",
+  "back": "所有项目",
+  "pending": "等待批准的内容。",
+  "ui": {
+    "openMenu": "打开导航",
+    "closeMenu": "关闭导航",
+    "breadcrumb": "面包屑导航",
+    "viewProject": "查看项目",
+    "categoryPending": "类别有待核实",
+    "openImage": "打开图片",
+    "closeGallery": "关闭图库",
+    "previousImage": "上一张图片",
+    "nextImage": "下一张图片",
+    "gallery": "图片库",
+    "imageCount": "第 {current} 张，共 {total} 张",
+    "contactUs": "联系我们",
+    "telephone": "电话",
+    "whatsapp": "WhatsApp",
+    "telephoneFallback": "电话咨询 — 前往联系页面",
+    "whatsappFallback": "WhatsApp 咨询 — 前往联系页面",
+    "galleryInstructions": "使用方向键或横向滑动浏览，按 Escape 关闭图库。",
+    "projectPreview": "项目预览"
+  },
+  "footer": {
+    "intro": "PT. Empat Putra Berlian Sejahtera。了解我们的公司、工业建筑专业领域及项目参考。",
+    "explore": "探索",
+    "contactPending": "经核实的联系方式将在 EPBS 批准后发布。",
+    "instagram": "Instagram",
+    "instagramPending": "官方 Instagram 账号有待核实。",
+    "rights": "版权所有。"
+  },
+  "preview": {
+    "eyebrow": "仅供开发 / 共享界面",
+    "title": "设计系统展示。",
+    "description": "共享组件的参考展示。本区域不会包含在生产导出中。",
+    "palette": "品牌色板",
+    "colors": ["森林绿", "炭黑", "暖象牙白", "白色", "翡翠绿", "石灰色"],
+    "typography": "字体排版",
+    "sample": "空间。结构。目标。",
+    "body": "充裕的留白、清晰的层次与建筑韵律。",
+    "caption": "图注 / 图片与补充说明",
+    "buttons": "操作",
+    "primary": "主要",
+    "secondary": "次要",
+    "outline": "边框",
+    "text": "文字链接",
+    "project": "项目卡片",
+    "gallery": "媒体与图片库"
+  },
+  "projectCategories": {
+    "industrial-construction": "工业建筑",
+    "commercial-construction": "商业建筑",
+    "property-development": "房地产开发"
+  },
+  "supporting": {
+    "common": {
+      "illustration": "开发用插图 · 等待批准的照片",
+      "pending": "信息有待批准",
+      "pendingBody": "本区域将在提供经核实的内容后完善。",
+      "development": "开发预览 · 内容尚未核实",
+      "ctaTitle": "清晰的起点。",
+      "ctaBody": "请告诉我们您的建筑需求。经核实的联系渠道正在准备中。",
+      "ctaAction": "联系 EPBS",
+      "viewAll": "查看所有项目",
+      "viewProfile": "公司介绍"
+    },
+    "about": {
+      "title": "EPBS 的历程",
+      "intro": "一家源自哲帕拉马永的建筑企业，业务经历涵盖工业及商业建筑。",
+      "overviewBody": "PT. Empat Putra Berlian Sejahtera 于 2018 年成立于哲帕拉马永，是一家建筑与开发企业。公司资料记录了工厂建设、厂房扩建和商业店屋等工程。",
+      "story": "阅读公司故事",
+      "vision": "愿景",
+      "mission": "使命",
+      "values": "公司价值观",
+      "identity": "公司简介",
+      "established": "成立年份",
+      "philosophy": "愿景与使命",
+      "experience": "已记录的建设经验",
+      "base": "公司所在地",
+      "journey": "公司历程",
+      "foundation": "从创立开始",
+      "experienceBody": "EPBS 的项目记录覆盖哲帕拉和克拉滕，包括工厂新建、厂房扩建及商业建筑。",
+      "field": "施工现场",
+      "fieldBody": "公司资料收录了工厂建设和扩建期间的现场记录，以及完工建筑的照片。",
+      "closing": "了解 EPBS 的建设工作",
+      "exploreExpertise": "查看业务能力"
+    },
+    "expertise": {
+      "title": "EPBS 建造什么",
+      "intro": "EPBS 的项目资料记录了工厂建设、厂房扩建和商业建筑。",
+      "introductionBody": "从工业设施到商业店屋，了解各领域的工作范围及相应项目。",
+      "process": "工作流程",
+      "related": "相关项目",
+      "scope": "已记录的工作范围",
+      "capabilities": "施工能力",
+      "viewCapability": "查看业务详情",
+      "overview": "业务概览",
+      "relatedCapabilities": "相关业务"
+    },
+    "projects": {
+      "title": "项目作品集",
+      "intro": "浏览 EPBS 已记录的代表性工程，涵盖工业设施建设与扩建及商业建筑。",
+      "collection": "项目展览",
+      "featured": "精选项目",
+      "empty": "获批的项目信息将在此添加。"
+    },
+    "detail": {
+      "pendingTitle": "项目信息正在准备中。",
+      "pendingBody": "此项目参考有待核实。客户详情、范围及照片尚未发布。",
+      "overview": "项目概览",
+      "information": "项目信息",
+      "client": "客户",
+      "location": "地点",
+      "category": "类别",
+      "scope": "工作范围",
+      "journey": "施工历程",
+      "gallery": "项目图库",
+      "outcome": "项目成果",
+      "next": "下一个项目",
+      "galleryPreview": "开发媒体预览",
+      "galleryPreviewBody": "这些建筑插图用于展示图库控件，并非本项目的照片。"
+    },
+    "contact": {
+      "title": "开启交流。",
+      "intro": "通过以下获批渠道联系 EPBS。",
+      "methods": "联系方式",
+      "telephone": "电话",
+      "whatsapp": "WhatsApp",
+      "email": "电子邮箱",
+      "office": "办公信息",
+      "location": "办公地点",
+      "directions": "路线导航",
+      "social": "社交媒体",
+      "instagram": "Instagram",
+      "pending": "经核实的联系信息正在准备中。",
+      "developmentPending": "此联系方式尚无获批数据，不发布任何链接。"
+    }
+  }
+}
