@@ -59,9 +59,9 @@ Motion durations are 200ms, 450ms and 900ms. Reduced-motion CSS is provided. No 
 
 ## Fonts
 
-`src/config/fonts.ts` uses `next/font/google` to self-host Manrope for headings, Inter for body/UI text, and Noto Sans SC for Simplified Chinese. Next.js downloads the open-license font files at build time and emits them as local static assets, so visitors never make runtime requests to Google Fonts. Latin fonts are preloaded; the Chinese font is intentionally not preloaded because its glyph coverage is much larger.
+`src/config/fonts.ts` uses `next/font/google` to self-host Manrope for headings and Inter for body/UI text. Simplified Chinese uses `src/assets/fonts/noto-sans-sc-cn.woff2`, a variable-weight subset derived from the open-license Noto Sans CJK SC font for the Chinese copy currently present in the repository; its OFL license is preserved beside the font. Latin fonts are preloaded. The Chinese font is intentionally not preloaded, but it is a single small subset instead of the full multi-megabyte CJK font.
 
-A build environment therefore needs network access the first time fonts are resolved. If a deployment pipeline must build without network access, download licensed WOFF2 files into the repository and replace the Google loaders with equivalent `next/font/local` configuration. Keep only the essential Latin fonts preloaded and do not globally preload a full Chinese font.
+Visitors never make runtime requests to Google Fonts. A build environment needs network access the first time the Latin Google fonts are resolved. If Chinese copy changes, verify the subset’s glyph coverage and regenerate or replace it with a complete licensed font before release.
 
 ## Asset placement and loading
 
@@ -96,7 +96,7 @@ python -m http.server 4173 --directory out
 
 Check `/`, all locale/page/detail URLs and assets in a browser. Unknown URLs must return HTTP 404. Production hosts must serve `404.html` as the error document **with status 404**, use directory indexes and preserve trailing slashes. Do not enable an SPA rewrite to `/index.html`. Python's basic server returns its own generic 404 body for missing paths; configure the production host to show the branded error document.
 
-Required gates are lint, strict typecheck, formatting and production build. Inspect all 31 expected HTML pages (the language entry plus 10 pages per locale), `out/404.html`, HTML language attributes, local asset/font paths and absence of video sources. Browser-level testing of the unused video primitive requires approved video fixtures in a later phase.
+Required gates are lint, strict typecheck, formatting and production build. Inspect the language entry and all 10 pages per locale (31 public documents), the generated 404 artifacts, HTML language attributes, local asset/font paths and absence of video sources. Browser-level testing of the unused video primitive requires approved video fixtures in a later phase.
 
 ## Shared UI preview
 

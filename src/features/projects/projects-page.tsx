@@ -25,16 +25,13 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
       (a, b) =>
         Number(b.status === 'verified') - Number(a.status === 'verified'),
     )
-    .map((project, index) => ({
+    .map((project) => ({
       slug: project.slug,
       href: route(locale, `projects/${project.slug}`),
       category: project.category && d.projectCategories[project.category],
       location: project.status === 'verified' ? project.location : null,
       draft: project.status === 'draft',
-      image: {
-        ...project.cover,
-        priority: index === 0 ? 'critical' : 'deferred',
-      } as const,
+      image: project.cover,
       title: project.translations[locale].title,
       description: project.translations[locale].description,
     }));

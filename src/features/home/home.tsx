@@ -316,12 +316,11 @@ export function Home({ locale }: { locale: Locale }) {
                       >
                         <figure className="home-project-figure">
                           <ResponsiveImage
-                            asset={{
-                              ...(project.status === 'draft'
+                            asset={
+                              project.status === 'draft'
                                 ? illustrations[index % illustrations.length]
-                                : project.cover),
-                              priority: 'high',
-                            }}
+                                : project.cover
+                            }
                             locale={locale}
                             sizes="(min-width: 1200px) 65vw, 100vw"
                           />

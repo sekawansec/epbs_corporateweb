@@ -1,4 +1,5 @@
-import { Inter, Manrope, Noto_Sans_SC } from 'next/font/google';
+import localFont from 'next/font/local';
+import { Inter, Manrope } from 'next/font/google';
 
 const manrope = Manrope({
   subsets: ['latin'],
@@ -10,8 +11,9 @@ const inter = Inter({
   variable: '--font-inter',
   fallback: ['Segoe UI', 'Arial', 'sans-serif'],
 });
-const notoSansSC = Noto_Sans_SC({
-  subsets: ['latin'],
+const notoSansSC = localFont({
+  src: '../assets/fonts/noto-sans-sc-cn.woff2',
+  weight: '100 900',
   variable: '--font-chinese',
   preload: false,
   fallback: ['PingFang SC', 'Microsoft YaHei', 'sans-serif'],
