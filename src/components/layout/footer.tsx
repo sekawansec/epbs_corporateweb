@@ -4,13 +4,7 @@ import { getContactDetails } from '@/features/contact/contact-details';
 import { route } from '@/lib/routes';
 import { Container } from './container';
 import { LanguageNav } from './language-nav';
-import {
-  ArrowUpRight,
-  Instagram,
-  Mail,
-  MapPin,
-  Phone,
-} from 'lucide-react';
+import { ArrowUpRight, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import type { Locale } from '@/types/locale';
 export function Footer({ locale }: { locale: Locale }) {
   const d = getDictionary(locale);
@@ -51,7 +45,10 @@ export function Footer({ locale }: { locale: Locale }) {
                 </a>
               )}
               {contact.telephone && (
-                <a className="footer-contact-item" href={contact.telephone.href}>
+                <a
+                  className="footer-contact-item"
+                  href={contact.telephone.href}
+                >
                   <Phone size={17} aria-hidden="true" />
                   <span>{contact.telephone.text}</span>
                 </a>

@@ -168,7 +168,9 @@ export function AboutPage({ locale }: { locale: Locale }) {
                     <EditorialImage
                       asset={
                         entry.image ??
-                        (index % 2 ? assets.commercialMayong : assets.factoryInterior)
+                        (index % 2
+                          ? assets.commercialMayong
+                          : assets.factoryInterior)
                       }
                       locale={locale}
                       sizes={

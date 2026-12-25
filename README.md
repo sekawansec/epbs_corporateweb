@@ -1,6 +1,6 @@
 # EPBS Company Profile
 
-Static, trilingual company profile for PT. Empat Putra Berlian Sejahtera. Phase 07 adds page-specific motion to the supporting pages while preserving the approved homepage and global navigation.
+Static, trilingual company profile for PT. Empat Putra Berlian Sejahtera. The implementation follows the proposal’s architectural editorial direction and uses the reference photography embedded in that document.
 
 ## Setup
 
@@ -23,7 +23,7 @@ pnpm format
 
 ## Design source and direction
 
-The [trilingual UI/UX proposal](docs/EPBS_Proposal_UI_UX_Trilingual_v1.docx) guides the supporting pages’ architectural editorial composition, forest and ivory palette, and media planning. The [EPBS company profile](docs/PT.%20EPBS%20Company%20Profile%20Versi%20IDN.pdf) supplies historical company facts and documented construction experience. Phase 06 uses static compositions and native controls. The existing homepage motion remains in place.
+The [trilingual UI/UX proposal](docs/EPBS_Proposal_UI_UX_Trilingual_v1.docx) guides the architectural editorial composition, forest and ivory palette, trilingual copy, media planning, and restrained motion. Its embedded reference photography supplies the currently available project imagery. Historical company facts and documented construction experience are represented conservatively; unverified client names, statistics, contract values, credentials, and claims are not published.
 
 ## Architecture and sitemap
 
@@ -47,7 +47,7 @@ Each locale (`id`, `en`, `zh-cn`) exports the homepage, About, Expertise, Projec
 | Expertise | `industrial-construction`, `commercial-construction`                                    |
 | Projects  | `factory-construction-klaten`, `factory-expansion-jepara`, `commercial-building-jepara` |
 
-The sitemap includes verified routes when an approved site origin is configured. The three original client-named project URLs still export as neutral, noindex pending pages. The brief’s names remain available for development review and require publication clearance. Slugs stay the same when switching languages. Unsupported locales and unknown slugs return 404 on a static host.
+The sitemap includes verified routes when an approved site origin is configured. Client-named references remain in the typed content model for development review, but only verified project routes are included in a production static export. Slugs stay the same when switching languages. Unsupported locales and unknown slugs return 404 on a static host.
 
 ## Tokens, typography and responsiveness
 
@@ -59,40 +59,24 @@ Motion durations are 200ms, 450ms and 900ms. Reduced-motion CSS is provided. No 
 
 ## Fonts
 
-No local fonts were supplied. `src/config/fonts.ts` centralizes system fallback stacks for Manrope, Inter and Noto Sans SC; the inline CSS variables are applied to every HTML root. There are no font imports, file references, preload links or build-time font requests. Chinese uses available Noto Sans SC, PingFang SC or Microsoft YaHei, then the platform sans-serif fallback.
+`src/config/fonts.ts` uses `next/font/google` to self-host Manrope for headings, Inter for body/UI text, and Noto Sans SC for Simplified Chinese. Next.js downloads the open-license font files at build time and emits them as local static assets, so visitors never make runtime requests to Google Fonts. Latin fonts are preloaded; the Chinese font is intentionally not preloaded because its glyph coverage is much larger.
 
-When licensed WOFF2 files arrive, place them in `public/fonts/`, keep their license files and replace the configuration in `src/config/fonts.ts` with `next/font/local` calls. For example, **only after that file exists**:
-
-```ts
-import localFont from 'next/font/local';
-const manrope = localFont({
-  src: '../../public/fonts/manrope-latin-variable.woff2',
-  variable: '--font-manrope',
-  weight: '200 800',
-  display: 'swap',
-  fallback: ['Arial', 'sans-serif'],
-});
-```
-
-Export the resulting variable class names through `fontVariables`; remove the corresponding inline entry from `fontStyles` so it cannot override the loaded font. Use equivalent Inter and subsetted CJK loaders. Preload only essential Latin fonts; do not globally preload a full Chinese font.
+A build environment therefore needs network access the first time fonts are resolved. If a deployment pipeline must build without network access, download licensed WOFF2 files into the repository and replace the Google loaders with equivalent `next/font/local` configuration. Keep only the essential Latin fonts preloaded and do not globally preload a full Chinese font.
 
 ## Asset placement and loading
 
-Current SVGs are original, local, explicitly labeled development placeholders. The EPBS wordmark is provisional, not an approved logo. No stock photography was downloaded. Replace manifest references only with approved assets:
+Current photography was extracted from the design proposal’s embedded company-profile reference images, then optimized as local JPEG/WebP assets. These are the best available local sources, but they are compressed document images rather than high-resolution production masters. Replace them with original project photography when EPBS supplies it, preserving the manifest dimensions, responsive variants, and trilingual alt text.
 
-| Placement                  | Required media                             | Priority        |
-| -------------------------- | ------------------------------------------ | --------------- |
-| `public/images/brand/`     | Approved logo and identity artwork         | critical        |
-| `public/images/home/`      | Hero poster; responsive AVIF/WebP variants | critical/high   |
-| `public/images/about/`     | Approved company/team photography          | normal          |
-| `public/images/expertise/` | Approved service photography               | normal          |
-| `public/images/projects/`  | Project covers and galleries               | normal/deferred |
-| `public/videos/home/`      | Optional compressed hero video             | deferred        |
-| `public/videos/projects/`  | Optional approved project videos           | deferred        |
+| Placement                 | Media                                         | Priority               |
+| ------------------------- | --------------------------------------------- | ---------------------- |
+| `public/images/brand/`    | Logo, favicon, and social preview artwork     | critical               |
+| `public/images/projects/` | Hero, project covers, and gallery photography | critical/high/deferred |
+| `public/videos/home/`     | Optional compressed hero video                | deferred               |
+| `public/videos/projects/` | Optional approved project videos              | deferred               |
 
-Create asset directories when files are available. Every image needs intrinsic dimensions and Indonesian, English and Chinese alt text. `ImageAsset.variants` holds width-based responsive sources; pass the actual rendered `sizes` to `ResponsiveImage`. SVG placeholders scale without raster variants. Static image handling uses native `<img>` with explicit dimensions, no Next optimization endpoint, eager loading for critical/high images and native lazy loading for normal/deferred images. On error, an accessible, dimension-preserving text fallback appears.
+Every image needs intrinsic dimensions and Indonesian, English and Chinese alt text. `ImageAsset.variants` holds width-based responsive sources; pass the actual rendered `sizes` to `ResponsiveImage`. Static image handling uses native `<img>` with explicit dimensions, no Next optimization endpoint, eager loading for critical/high images and native lazy loading for normal/deferred images. On error, an accessible, dimension-preserving text fallback appears.
 
-`preloadCriticalImage` uses the same URL, srcset and sizes as the rendered image to avoid duplicate requests. The shared layout preloads the logo. Each page may preload its own critical hero or lead image using its rendered source selection. The home hero uses a restrained static image/overlay to demonstrate transparent navigation with readable contrast. Scrolling changes the header tone without changing its height. Never preload an off-page image or video.
+`preloadCriticalImage` uses the same URL, srcset and sizes as the rendered image to avoid duplicate requests. The shared layout preloads the logo. Each page may preload its own critical hero or lead image using its rendered source selection. The home hero uses a restrained static image/overlay with readable contrast. Scrolling changes the header tone without changing its height. Never preload an off-page image or video.
 
 `HeroVideo` renders its poster in static HTML. A video source is mounted only when visible, the document is active and motion/data preferences permit it. It honors reduced motion, reduced data, Save-Data and 2G where the browser exposes them. Playback failure keeps the poster; native controls allow pausing. No approved videos exist, so the primitive is not used by current pages and no video is requested. Reduced-data detection depends on browser support. There are no external media requests, loading screens or animation bundles in the current page tree.
 
@@ -100,7 +84,7 @@ Create asset directories when files are available. Every image needs intrinsic d
 
 Edit the matching key in `src/i18n/dictionaries/{id,en,zh-cn}.json`. `Dictionary` is inferred from English and all dictionaries are checked against it. Content models use `Record<Locale, T>` so every translation is required. Keep user-facing content in dictionaries/domain data, not page markup. Shared branding, language names and the standalone entry/404 multilingual labels are deliberate exceptions.
 
-Update draft status only after EPBS approval. Cards, project badges and detail-page noindex behavior follow status; the reference index stays noindex until editorial approval. Category keys are translated; location is shown only for verified projects. Set `site.instagram` only to an approved official account URL; until then the footer shows a translated verification notice instead of an invented social link. Leave unknown factual fields `null`. New projects require a stable shared slug, verified client relationship, three translations and approved asset metadata. Static parameters derive from the content, not a duplicate route list.
+Update draft status only after EPBS approval. Cards, project badges and detail-page noindex behavior follow status. Category keys are translated; location is shown only for verified projects. Public-source contact details and the proposal-supplied Instagram URL are centralized in `src/config/site.ts` so EPBS can verify or replace them before deployment. Leave unknown factual fields `null`. New projects require a stable shared slug, verified client relationship, three translations and approved asset metadata. Static parameters derive from the content, not a duplicate route list.
 
 ## Static deployment and validation
 
@@ -112,11 +96,11 @@ python -m http.server 4173 --directory out
 
 Check `/`, all locale/page/detail URLs and assets in a browser. Unknown URLs must return HTTP 404. Production hosts must serve `404.html` as the error document **with status 404**, use directory indexes and preserve trailing slashes. Do not enable an SPA rewrite to `/index.html`. Python's basic server returns its own generic 404 body for missing paths; configure the production host to show the branded error document.
 
-Required gates are lint, strict typecheck, formatting and production build. Inspect all 40 expected HTML pages (root plus 13 per locale), `out/404.html`, HTML language attributes, local asset/font paths and absence of video sources. Browser-level testing of the unused video primitive requires approved video fixtures in a later phase.
+Required gates are lint, strict typecheck, formatting and production build. Inspect all 31 expected HTML pages (the language entry plus 10 pages per locale), `out/404.html`, HTML language attributes, local asset/font paths and absence of video sources. Browser-level testing of the unused video primitive requires approved video fixtures in a later phase.
 
 ## Shared UI preview
 
-Run `pnpm dev` and open `/id/`, `/en/` or `/zh-cn/`. A development-only section beneath the home hero demonstrates the palette, typography, four button variants, text links, project card and an interactive two-image placeholder lightbox. The live header/footer surround the preview. No public design-system route is created, and production rendering excludes the preview.
+Run `pnpm dev` and open `/id/`, `/en/` or `/zh-cn/`. A development-only section beneath the home page demonstrates the palette, typography, four button variants, text links, project card and an interactive two-image gallery lightbox. The live header/footer surround the preview. No public design-system route is created, and production rendering excludes the preview.
 
 For production visual review use the localized home, About, Expertise overview and detail routes, and Projects listing and detail routes. The Projects listing opens a native preview dialog for each published item. Project detail image galleries appear when gallery assets are assigned.
 
