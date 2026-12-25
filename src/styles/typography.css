@@ -1,5 +1,5 @@
 body {
-  font-family: var(--font-inter), Arial, sans-serif;
+  font-family: var(--font-inter);
   font-size: clamp(1rem, 1.25vw, 1.125rem);
   line-height: 1.7;
   font-weight: 400;
@@ -8,7 +8,7 @@ h1,
 h2,
 h3,
 .hero-title {
-  font-family: var(--font-manrope), Arial, sans-serif;
+  font-family: var(--font-manrope);
   font-weight: 600;
   letter-spacing: -0.04em;
   text-wrap: balance;
@@ -46,8 +46,7 @@ nav {
   line-height: 1.5;
 }
 :lang(zh-CN) {
-  font-family:
-    var(--font-chinese), 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: var(--font-chinese);
   letter-spacing: normal;
 }
 @media (min-width: 768px) {
