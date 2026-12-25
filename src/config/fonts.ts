@@ -1,10 +1,20 @@
-import type { CSSProperties } from 'react';
-// No external font service or missing file is referenced. Replace these stacks with
-// next/font/local variables here once licensed WOFF2 files arrive; see README.
-export const fontVariables = 'font-system';
-export const fontStyles = {
-  '--font-manrope': '"Manrope", "Avenir Next", "Segoe UI", Arial, sans-serif',
-  '--font-inter': '"Inter", "Segoe UI", Arial, sans-serif',
-  '--font-chinese':
-    '"Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif',
-} as CSSProperties;
+import { Inter, Manrope, Noto_Sans_SC } from 'next/font/google';
+
+const manrope = Manrope({
+  subsets: ['latin'],
+  variable: '--font-manrope',
+  fallback: ['Avenir Next', 'Segoe UI', 'Arial', 'sans-serif'],
+});
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+  fallback: ['Segoe UI', 'Arial', 'sans-serif'],
+});
+const notoSansSC = Noto_Sans_SC({
+  subsets: ['latin'],
+  variable: '--font-chinese',
+  preload: false,
+  fallback: ['PingFang SC', 'Microsoft YaHei', 'sans-serif'],
+});
+
+export const fontVariables = `${manrope.variable} ${inter.variable} ${notoSansSC.variable}`;

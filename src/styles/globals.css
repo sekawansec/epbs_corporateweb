@@ -8,6 +8,10 @@
 html {
   scrollbar-gutter: stable;
 }
+html,
+body {
+  overflow-x: clip;
+}
 body {
   margin: 0;
   background: var(--background);

@@ -93,7 +93,7 @@
   background: var(--primary);
 }
 .epbs-home .home-editorial-figure .home-media-clip {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 4 / 3;
 }
 .epbs-home .home-media-clip > img,
 .epbs-home .home-media-clip > .image-fallback {
@@ -395,6 +395,9 @@
   }
   .epbs-home .home-editorial-figure {
     padding-top: 88px;
+  }
+  .epbs-home .home-editorial-figure .home-media-clip {
+    aspect-ratio: 4 / 5;
   }
   .epbs-home .home-expertise-list {
     margin-top: 88px;

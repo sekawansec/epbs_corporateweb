@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import { fontVariables, fontStyles } from '@/config/fonts';
+import { fontVariables } from '@/config/fonts';
 import '@/styles/globals.css';
 export default function GlobalNotFound() {
   return (
-    <html lang="en" className={fontVariables} style={fontStyles}>
+    <html lang="en" className={fontVariables}>
       <head>
         <title>404 | EPBS</title>
         <meta name="robots" content="noindex" />

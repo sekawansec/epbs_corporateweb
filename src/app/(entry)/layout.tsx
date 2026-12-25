@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { fontVariables, fontStyles } from '@/config/fonts';
+import { fontVariables } from '@/config/fonts';
 import { createEntryMetadata } from '@/lib/seo';
 export function generateMetadata(): Metadata {
   return createEntryMetadata();
@@ -11,7 +11,7 @@ export default function EntryLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={fontVariables} style={fontStyles}>
+    <html lang="en" className={fontVariables}>
       <body>{children}</body>
     </html>
   );

@@ -3,7 +3,7 @@ import { locales } from '@/i18n/config';
 import { getDictionary, resolveLocale } from '@/i18n/get-dictionary';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
-import { fontVariables, fontStyles } from '@/config/fonts';
+import { fontVariables } from '@/config/fonts';
 import { site } from '@/config/site';
 import { assets } from '@/assets/manifest';
 import { preloadCriticalImage } from '@/lib/preload';
@@ -37,7 +37,6 @@ export default async function LocaleLayout({
     <html
       lang={locale === 'zh-cn' ? 'zh-CN' : locale}
       className={fontVariables}
-      style={fontStyles}
     >
       <body>
         <a className="skip-link" href="#main">
