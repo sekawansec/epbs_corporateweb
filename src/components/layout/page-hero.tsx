@@ -44,7 +44,6 @@ export function PageHero({
         />
         {metaNumber && <HeroMeta number={metaNumber} label={eyebrow} />}
         <div className="support-hero-copy">
-          <p className="eyebrow">{eyebrow}</p>
           <h1 className="support-hero-heading">
             <span className="support-title-mask support-heading-mask">
               <span data-page-title>{title}</span>

@@ -66,14 +66,6 @@ export function ContactPage({ locale }: { locale: Locale }) {
                   </a>
                 </div>
               </article>
-            ) : isDevelopment ? (
-              <article key={key}>
-                <Icon size={24} strokeWidth={1.5} aria-hidden="true" />
-                <div>
-                  <h3>{label}</h3>
-                  <p className="caption">{t.developmentPending}</p>
-                </div>
-              </article>
             ) : null,
           )}
         </div>
