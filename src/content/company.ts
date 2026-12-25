@@ -50,9 +50,9 @@ export const company: Company = {
   name: site.companyName,
   shortName: site.name,
   sector: {
-    id: 'Konstruksi industri',
-    en: 'Industrial construction',
-    'zh-cn': '工业建筑',
+    id: 'Konstruksi dan pengembangan',
+    en: 'Construction and development',
+    'zh-cn': '建筑与开发',
   },
   // Historical company base and incorporation milestones from the profile, pp. 1–3.
   base: {

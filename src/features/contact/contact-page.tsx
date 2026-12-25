@@ -13,7 +13,6 @@ import { PageSection } from '@/components/layout/page-section';
 import { ContentPending } from '@/components/ui/content-pending';
 import { TextLink } from '@/components/ui/text-link';
 import { getDictionary } from '@/i18n/get-dictionary';
-import { isDevelopment } from '@/lib/content-visibility';
 import { getContactDetails } from './contact-details';
 import type { Locale } from '@/types/locale';
 export function ContactPage({ locale }: { locale: Locale }) {
@@ -73,58 +72,37 @@ export function ContactPage({ locale }: { locale: Locale }) {
           <ContentPending body={t.pending} />
         )}
       </PageSection>
-      {(info.address || isDevelopment) && (
+      {info.address && (
         <PageSection title={t.office} code="C-03">
-          {info.address ? (
-            <address className="support-address">
-              <MapPin size={24} aria-hidden="true" />
-              <span>{info.address}</span>
-            </address>
-          ) : (
-            <ContentPending
-              body={t.developmentPending}
-              label={d.supporting.common.development}
-            />
-          )}
+          <address className="support-address">
+            <MapPin size={24} aria-hidden="true" />
+            <span>{info.address}</span>
+          </address>
         </PageSection>
       )}
-      {(info.directions || isDevelopment) && (
+      {info.directions && (
         <PageSection title={t.location} code="C-04">
-          {info.directions ? (
-            <TextLink
-              href={info.directions}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t.directions}
-            </TextLink>
-          ) : (
-            <ContentPending
-              body={t.developmentPending}
-              label={d.supporting.common.development}
-            />
-          )}
+          <TextLink
+            href={info.directions}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t.directions}
+          </TextLink>
         </PageSection>
       )}
-      {(info.instagram || isDevelopment) && (
+      {info.instagram && (
         <PageSection title={t.social} code="C-05">
-          {info.instagram ? (
-            <a
-              className="support-social"
-              href={info.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Instagram aria-hidden="true" />
-              <span>{t.instagram}</span>
-              <ArrowUpRight size={18} aria-hidden="true" />
-            </a>
-          ) : (
-            <ContentPending
-              body={t.developmentPending}
-              label={d.supporting.common.development}
-            />
-          )}
+          <a
+            className="support-social"
+            href={info.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Instagram aria-hidden="true" />
+            <span>{t.instagram}</span>
+            <ArrowUpRight size={18} aria-hidden="true" />
+          </a>
         </PageSection>
       )}
     </SupportingPage>
