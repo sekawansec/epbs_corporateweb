@@ -13,7 +13,7 @@ export const assets: {
 } = {
   socialPreview: {
     kind: 'image',
-    src: '/images/brand/social-preview.png',
+    src: '/images/brand/social-preview.jpg',
     width: 1200,
     height: 630,
     priority: 'deferred',
