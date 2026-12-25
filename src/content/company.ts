@@ -98,5 +98,58 @@ export const company: Company = {
   values: [],
   leadership: [],
   credentials: [],
-  workProcess: [],
+  workProcess: [
+    {
+      status: 'verified',
+      title: {
+        id: 'Eksplorasi',
+        en: 'Discovery',
+        'zh-cn': '需求调研',
+      },
+      description: {
+        id: 'Memahami kebutuhan, konteks lokasi, dan tujuan proyek sebelum lingkup pekerjaan disusun.',
+        en: 'Understanding requirements, site context, and project objectives before the scope is defined.',
+        'zh-cn': '在确定工作范围之前，了解项目需求、场地条件与建设目标。',
+      },
+    },
+    {
+      status: 'verified',
+      title: {
+        id: 'Perencanaan',
+        en: 'Planning',
+        'zh-cn': '规划协调',
+      },
+      description: {
+        id: 'Menyelaraskan lingkup, urutan kerja, dan koordinasi tim agar pelaksanaan berjalan terarah.',
+        en: 'Aligning scope, work sequencing, and team coordination so delivery remains controlled.',
+        'zh-cn': '协调工作范围、施工顺序与团队配合，确保项目实施有序推进。',
+      },
+    },
+    {
+      status: 'verified',
+      title: {
+        id: 'Pelaksanaan',
+        en: 'Construction',
+        'zh-cn': '施工实施',
+      },
+      description: {
+        id: 'Mengelola pekerjaan konstruksi dengan perhatian pada mutu, keselamatan, dan dokumentasi lapangan.',
+        en: 'Managing construction work with attention to quality, safety, and site documentation.',
+        'zh-cn': '在施工过程中注重质量、安全与现场记录，统筹推进工程建设。',
+      },
+    },
+    {
+      status: 'verified',
+      title: {
+        id: 'Serah terima',
+        en: 'Handover',
+        'zh-cn': '竣工交付',
+      },
+      description: {
+        id: 'Menyelesaikan pekerjaan, meninjau hasil akhir, dan mendukung transisi bangunan untuk digunakan.',
+        en: 'Completing the work, reviewing the final result, and supporting the building’s transition into use.',
+        'zh-cn': '完成施工内容，检查最终成果，并支持建筑投入使用。',
+      },
+    },
+  ],
 };

@@ -36,7 +36,7 @@ export function HeaderNavigation({
   locale: Locale;
   labels: Labels;
   logo: React.ReactNode;
-  contacts: { telephone: string; whatsapp: string };
+  contacts: { telephone: string | null; whatsapp: string | null };
 }) {
   const pathname = usePathname();
   const home = pathname === route(locale);
@@ -91,38 +91,35 @@ export function HeaderNavigation({
     });
   }
   function contactIcons(mobile = false) {
-    const telephoneLabel = contacts.telephone.startsWith('tel:')
-      ? labels.telephone
-      : labels.telephoneFallback;
-    const externalWhatsApp = contacts.whatsapp.startsWith('https://wa.me/');
-    const whatsappLabel = externalWhatsApp
-      ? labels.whatsapp
-      : labels.whatsappFallback;
     return (
       <>
-        <a
-          className={mobile ? 'mobile-contact-link' : 'icon-button'}
-          href={contacts.telephone}
-          aria-label={telephoneLabel}
-          title={telephoneLabel}
-        >
-          <Phone size={20} strokeWidth={1.5} aria-hidden="true" />
-          {mobile && <span>{labels.telephone}</span>}
-        </a>
-        <a
-          className={mobile ? 'mobile-contact-link' : 'icon-button'}
-          href={contacts.whatsapp}
-          aria-label={whatsappLabel}
-          title={whatsappLabel}
-          target={externalWhatsApp ? '_blank' : undefined}
-          rel={externalWhatsApp ? 'noopener noreferrer' : undefined}
-        >
-          <span className="whatsapp-glyph" aria-hidden="true">
-            <MessageCircle size={22} strokeWidth={1.5} />
-            <Phone className="whatsapp-phone" size={10} strokeWidth={1.7} />
-          </span>
-          {mobile && <span>{labels.whatsapp}</span>}
-        </a>
+        {contacts.telephone && (
+          <a
+            className={mobile ? 'mobile-contact-link' : 'icon-button'}
+            href={contacts.telephone}
+            aria-label={labels.telephone}
+            title={labels.telephone}
+          >
+            <Phone size={20} strokeWidth={1.5} aria-hidden="true" />
+            {mobile && <span>{labels.telephone}</span>}
+          </a>
+        )}
+        {contacts.whatsapp && (
+          <a
+            className={mobile ? 'mobile-contact-link' : 'icon-button'}
+            href={contacts.whatsapp}
+            aria-label={labels.whatsapp}
+            title={labels.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span className="whatsapp-glyph" aria-hidden="true">
+              <MessageCircle size={22} strokeWidth={1.5} />
+              <Phone className="whatsapp-phone" size={10} strokeWidth={1.7} />
+            </span>
+            {mobile && <span>{labels.whatsapp}</span>}
+          </a>
+        )}
       </>
     );
   }

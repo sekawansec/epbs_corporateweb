@@ -8,7 +8,7 @@ interface HomeContent {
   hero: { lines: string[]; scroll: string };
   introduction: HomeSection;
   highlights: HomeSection & { items: { title: string; body: string }[] };
-  expertise: HomeSection & { scenes: { title: string; body: string }[] };
+  expertise: HomeSection;
   projects: HomeSection & {
     pendingTitle: string;
     pendingBody: string;
@@ -22,60 +22,53 @@ interface HomeContent {
     approvedBody: string;
     steps: { title: string; body: string }[];
   };
-  credentials: HomeSection & { items: string[]; pending: string };
+  credentials: HomeSection & {
+    items: { title: string; body: string }[];
+  };
   contact: HomeSection & { action: string };
-  illustration: string;
 }
 const content: Localized<HomeContent> = {
   en: {
-    hero: { lines: ['Structure.', 'With purpose.'], scroll: 'Discover EPBS' },
+    hero: {
+      lines: ['Building Industry.', 'Shaping Progress.'],
+      scroll: 'Discover EPBS',
+    },
     introduction: {
       eyebrow: '02 / Introduction',
-      title: 'Space to build what comes next.',
-      body: 'PT. Empat Putra Berlian Sejahtera (EPBS). An introduction to our company and its industrial construction focus. Our full company story will follow editorial approval.',
+      title: 'Construction and development grounded in real work.',
+      body: 'PT. Empat Putra Berlian Sejahtera (EPBS) is a construction and development company based in Mayong, Jepara. Founded in 2018, the company brings documented experience across industrial facilities and commercial buildings.',
     },
     highlights: {
       eyebrow: '03 / Company highlights',
-      title: 'A clear point of departure.',
-      body: 'Company identity and focus from the project brief. Verified performance figures will be added when available.',
+      title: 'A track record presented with discipline.',
+      body: 'The EPBS portfolio focuses on documented work across Jepara and Klaten, presenting clear evidence before broad claims.',
       items: [
-        { title: 'EPBS', body: 'PT. Empat Putra Berlian Sejahtera' },
         {
-          title: 'Industrial construction',
-          body: 'The company focus described in the brief.',
+          title: '2018',
+          body: 'The year PT. Empat Putra Berlian Sejahtera was founded.',
         },
         {
-          title: 'Project references',
-          body: 'Reference relationships and project details await verification.',
+          title: 'Industrial & commercial',
+          body: 'Documented factory construction, factory expansion, and commercial building work.',
+        },
+        {
+          title: 'Jepara · Klaten',
+          body: 'Project locations documented across Central Java.',
         },
       ],
     },
     expertise: {
       eyebrow: '04 / Expertise',
-      title: 'An industrial perspective.',
-      body: 'Illustrative visual studies for the expertise section. These draft scenes do not establish a verified service scope.',
-      scenes: [
-        {
-          title: 'Industrial environments',
-          body: 'Industrial construction is the focus described in the brief. The detailed service scope awaits EPBS approval.',
-        },
-        {
-          title: 'Structure and scale',
-          body: 'An architectural study for development. Technical capabilities and structural scope are pending verification.',
-        },
-        {
-          title: 'Spaces for work',
-          body: 'A spatial study for development. Approved application descriptions and imagery will be added later.',
-        },
-      ],
+      title: 'Industrial scale. Commercial precision.',
+      body: 'Documented EPBS capabilities cover factory construction, factory expansion, and commercial building work.',
     },
     projects: {
+      eyebrow: '05 / Featured projects',
+      title: 'Featured projects.',
+      body: 'Explore documented industrial and commercial work from the EPBS portfolio.',
       pendingTitle: 'Project information is being prepared.',
       pendingBody:
         'Project details and photography will appear after verification and approval.',
-      eyebrow: '05 / Featured projects',
-      title: 'Selected projects.',
-      body: 'Explore verified featured projects.',
       draftTitle: 'Project references, in view.',
       draftBody:
         'Development selection from the brief. All entries below are drafts; project relationships, details and imagery require approval.',
@@ -83,91 +76,99 @@ const content: Localized<HomeContent> = {
       all: 'Explore all projects',
     },
     approach: {
+      eyebrow: '06 / Work approach',
+      title: 'From first brief to final handover.',
+      body: 'A clear construction process, from understanding requirements through coordinated delivery.',
+      approvedBody:
+        'A clear construction process from the first conversation through final handover.',
       pendingBody:
         'Verified workflow information will be added after approval.',
-      approvedBody: 'Our work process, step by step.',
-      eyebrow: '06 / Work approach',
-      title: 'From brief to built space.',
-      body: 'Proposed page structure, pending approval. These editorial stages are placeholders for EPBS’s verified workflow.',
       steps: [
         {
-          title: 'Brief and scope',
-          body: 'The approved briefing process and scope definition will be described here.',
+          title: 'Discovery',
+          body: 'Understand requirements, site context, and project objectives.',
         },
         {
-          title: 'Plan and coordinate',
-          body: 'The approved planning and coordination approach will be described here.',
+          title: 'Planning',
+          body: 'Align scope, sequencing, and coordination before execution.',
         },
         {
-          title: 'Build and hand over',
-          body: 'The approved delivery and handover process will be described here.',
+          title: 'Construction',
+          body: 'Manage the work with attention to quality, safety, and documentation.',
+        },
+        {
+          title: 'Handover',
+          body: 'Complete, review, and prepare the building for use.',
         },
       ],
     },
     credentials: {
       eyebrow: '07 / Credentials',
       title: 'Evidence before claims.',
-      body: 'Company records and certifications will appear only after EPBS verification. No credentials are claimed in this development version.',
-      items: ['Company documents', 'Certifications'],
-      pending: 'Pending verified documents',
+      body: 'EPBS communicates its foundation, documented work, and project evidence clearly, without inflating unverified claims.',
+      items: [
+        {
+          title: 'Founded as a legal entity',
+          body: 'PT. Empat Putra Berlian Sejahtera was established in 2018.',
+        },
+        {
+          title: 'Documented built work',
+          body: 'Industrial and commercial projects are recorded in the company profile.',
+        },
+        {
+          title: 'Responsible publication',
+          body: 'Client names, project figures, and additional credentials are published only after approval.',
+        },
+      ],
     },
     contact: {
       eyebrow: '08 / Contact',
-      title: 'Let’s discuss what comes next.',
-      body: 'Start with a conversation about your construction requirements. Verified contact channels will be published after approval.',
-      action: 'Visit contact page',
+      title: 'Let’s discuss your project.',
+      body: 'Tell us what you want to build. EPBS is ready to start the conversation about your industrial or commercial construction requirements.',
+      action: 'Contact EPBS',
     },
-    illustration: 'Development illustration · Not project photography',
   },
   id: {
-    hero: { lines: ['Struktur.', 'Dengan tujuan.'], scroll: 'Kenali EPBS' },
+    hero: {
+      lines: ['Membangun Industri.', 'Menggerakkan Kemajuan.'],
+      scroll: 'Kenali EPBS',
+    },
     introduction: {
       eyebrow: '02 / Perkenalan',
-      title: 'Ruang untuk langkah berikutnya.',
-      body: 'PT. Empat Putra Berlian Sejahtera (EPBS). Perkenalan perusahaan dan fokus konstruksi industrinya. Kisah lengkap perusahaan akan tersedia setelah persetujuan editorial.',
+      title: 'Konstruksi dan pengembangan yang berakar pada pekerjaan nyata.',
+      body: 'PT. Empat Putra Berlian Sejahtera (EPBS) adalah perusahaan konstruksi dan pengembangan yang berbasis di Mayong, Jepara. Berdiri pada 2018, perusahaan memiliki pengalaman terdokumentasi pada fasilitas industri dan bangunan komersial.',
     },
     highlights: {
       eyebrow: '03 / Sorotan perusahaan',
-      title: 'Titik awal yang jelas.',
-      body: 'Identitas dan fokus perusahaan dari brief proyek. Angka kinerja terverifikasi akan ditambahkan saat tersedia.',
+      title: 'Rekam jejak yang disampaikan dengan disiplin.',
+      body: 'Portofolio EPBS berfokus pada pekerjaan terdokumentasi di Jepara dan Klaten, dengan bukti yang jelas sebelum klaim yang luas.',
       items: [
-        { title: 'EPBS', body: 'PT. Empat Putra Berlian Sejahtera' },
         {
-          title: 'Konstruksi industri',
-          body: 'Fokus perusahaan yang dijelaskan dalam brief.',
+          title: '2018',
+          body: 'Tahun berdirinya PT. Empat Putra Berlian Sejahtera.',
         },
         {
-          title: 'Referensi proyek',
-          body: 'Hubungan referensi dan detail proyek menunggu verifikasi.',
+          title: 'Industri & komersial',
+          body: 'Pembangunan pabrik, perluasan pabrik, dan bangunan komersial yang terdokumentasi.',
+        },
+        {
+          title: 'Jepara · Klaten',
+          body: 'Lokasi proyek yang terdokumentasi di Jawa Tengah.',
         },
       ],
     },
     expertise: {
       eyebrow: '04 / Keahlian',
-      title: 'Perspektif industri.',
-      body: 'Studi visual ilustratif untuk bagian keahlian. Adegan draf ini bukan pernyataan lingkup layanan terverifikasi.',
-      scenes: [
-        {
-          title: 'Lingkungan industri',
-          body: 'Konstruksi industri adalah fokus dalam brief. Lingkup layanan terperinci menunggu persetujuan EPBS.',
-        },
-        {
-          title: 'Struktur dan skala',
-          body: 'Studi arsitektur untuk pengembangan. Kemampuan teknis dan lingkup struktur menunggu verifikasi.',
-        },
-        {
-          title: 'Ruang untuk berkarya',
-          body: 'Studi ruang untuk pengembangan. Deskripsi penerapan dan gambar yang disetujui akan ditambahkan kemudian.',
-        },
-      ],
+      title: 'Skala industri. Presisi komersial.',
+      body: 'Kapabilitas EPBS yang terdokumentasi mencakup pembangunan pabrik, perluasan pabrik, dan pekerjaan bangunan komersial.',
     },
     projects: {
+      eyebrow: '05 / Proyek unggulan',
+      title: 'Proyek unggulan.',
+      body: 'Jelajahi pekerjaan industri dan komersial yang terdokumentasi dalam portofolio EPBS.',
       pendingTitle: 'Informasi proyek sedang dipersiapkan.',
       pendingBody:
         'Detail dan foto proyek akan ditampilkan setelah verifikasi dan persetujuan.',
-      eyebrow: '05 / Proyek unggulan',
-      title: 'Pilihan proyek.',
-      body: 'Jelajahi proyek unggulan terverifikasi.',
       draftTitle: 'Referensi proyek dalam pandangan.',
       draftBody:
         'Pilihan pengembangan dari brief. Semua entri berikut adalah draf; hubungan proyek, detail, dan gambar memerlukan persetujuan.',
@@ -175,84 +176,98 @@ const content: Localized<HomeContent> = {
       all: 'Jelajahi semua proyek',
     },
     approach: {
+      eyebrow: '06 / Pendekatan kerja',
+      title: 'Dari brief awal hingga serah terima.',
+      body: 'Proses konstruksi yang jelas, mulai dari memahami kebutuhan hingga pelaksanaan yang terkoordinasi.',
+      approvedBody:
+        'Proses konstruksi yang jelas dari percakapan pertama hingga serah terima akhir.',
       pendingBody:
         'Informasi alur kerja terverifikasi akan ditambahkan setelah persetujuan.',
-      approvedBody: 'Proses kerja kami, tahap demi tahap.',
-      eyebrow: '06 / Pendekatan kerja',
-      title: 'Dari brief menuju ruang terbangun.',
-      body: 'Usulan struktur halaman, menunggu persetujuan. Tahap editorial ini adalah placeholder untuk alur kerja EPBS yang terverifikasi.',
       steps: [
         {
-          title: 'Brief dan lingkup',
-          body: 'Proses pengarahan dan penentuan lingkup yang disetujui akan dijelaskan di sini.',
+          title: 'Eksplorasi',
+          body: 'Memahami kebutuhan, konteks lokasi, dan tujuan proyek.',
         },
         {
-          title: 'Rencana dan koordinasi',
-          body: 'Pendekatan perencanaan dan koordinasi yang disetujui akan dijelaskan di sini.',
+          title: 'Perencanaan',
+          body: 'Menyelaraskan lingkup, urutan kerja, dan koordinasi sebelum pelaksanaan.',
         },
         {
-          title: 'Pembangunan dan serah terima',
-          body: 'Proses pelaksanaan dan serah terima yang disetujui akan dijelaskan di sini.',
+          title: 'Pelaksanaan',
+          body: 'Mengelola pekerjaan dengan perhatian pada mutu, keselamatan, dan dokumentasi.',
+        },
+        {
+          title: 'Serah terima',
+          body: 'Menyelesaikan, meninjau, dan menyiapkan bangunan untuk digunakan.',
         },
       ],
     },
     credentials: {
       eyebrow: '07 / Kredensial',
       title: 'Bukti sebelum klaim.',
-      body: 'Dokumen perusahaan dan sertifikasi hanya akan ditampilkan setelah verifikasi EPBS. Tidak ada klaim kredensial dalam versi pengembangan ini.',
-      items: ['Dokumen perusahaan', 'Sertifikasi'],
-      pending: 'Menunggu dokumen terverifikasi',
+      body: 'EPBS menyampaikan fondasi perusahaan, pekerjaan terdokumentasi, dan bukti proyek secara jelas tanpa memperbesar klaim yang belum diverifikasi.',
+      items: [
+        {
+          title: 'Berdiri sebagai badan hukum',
+          body: 'PT. Empat Putra Berlian Sejahtera didirikan pada 2018.',
+        },
+        {
+          title: 'Pekerjaan terdokumentasi',
+          body: 'Proyek industri dan komersial tercatat dalam profil perusahaan.',
+        },
+        {
+          title: 'Publikasi yang bertanggung jawab',
+          body: 'Nama klien, angka proyek, dan kredensial tambahan hanya diterbitkan setelah disetujui.',
+        },
+      ],
     },
     contact: {
       eyebrow: '08 / Kontak',
-      title: 'Mari bicarakan langkah berikutnya.',
-      body: 'Mulai percakapan tentang kebutuhan konstruksi Anda. Saluran kontak terverifikasi akan diterbitkan setelah persetujuan.',
-      action: 'Kunjungi halaman kontak',
+      title: 'Mari diskusikan proyek Anda.',
+      body: 'Sampaikan apa yang ingin Anda bangun. EPBS siap memulai percakapan tentang kebutuhan konstruksi industri atau komersial Anda.',
+      action: 'Hubungi EPBS',
     },
-    illustration: 'Ilustrasi pengembangan · Bukan foto proyek',
   },
   'zh-cn': {
-    hero: { lines: ['构筑空间。', '承载愿景。'], scroll: '了解 EPBS' },
+    hero: {
+      lines: ['建设产业空间，', '推动发展进程。'],
+      scroll: '了解 EPBS',
+    },
     introduction: {
       eyebrow: '02 / 公司介绍',
-      title: '为下一步留出空间。',
-      body: 'PT. Empat Putra Berlian Sejahtera（EPBS）。了解公司及其工业建筑业务方向。完整的公司介绍将在编辑批准后发布。',
+      title: '立足实际工程的建筑与开发。',
+      body: 'PT. Empat Putra Berlian Sejahtera（EPBS）是一家位于哲帕拉马永的建筑与开发企业。公司成立于 2018 年，在工业设施及商业建筑方面拥有已记录的工程经验。',
     },
     highlights: {
       eyebrow: '03 / 公司要点',
-      title: '清晰的起点。',
-      body: '以下公司身份及业务方向来自项目简报。经核实的业绩数据将在提供后添加。',
+      title: '以严谨方式呈现工程业绩。',
+      body: 'EPBS 的项目作品聚焦哲帕拉与克拉滕已记录的工程，以清晰的项目证据体现企业实力。',
       items: [
-        { title: 'EPBS', body: 'PT. Empat Putra Berlian Sejahtera' },
-        { title: '工业建筑', body: '项目简报中描述的公司业务方向。' },
-        { title: '项目参考', body: '参考合作关系及项目详情有待核实。' },
+        {
+          title: '2018',
+          body: 'PT. Empat Putra Berlian Sejahtera 成立年份。',
+        },
+        {
+          title: '工业与商业',
+          body: '已记录的工厂建设、厂房扩建及商业建筑工程。',
+        },
+        {
+          title: '哲帕拉 · 克拉滕',
+          body: '项目地点分布在中爪哇地区。',
+        },
       ],
     },
     expertise: {
       eyebrow: '04 / 专业领域',
-      title: '工业视角。',
-      body: '专业领域部分的视觉示意研究。这些草稿场景并不代表已核实的服务范围。',
-      scenes: [
-        {
-          title: '工业环境',
-          body: '工业建筑是简报中描述的业务方向。详细服务范围有待 EPBS 批准。',
-        },
-        {
-          title: '结构与尺度',
-          body: '开发用建筑研究。技术能力及结构服务范围有待核实。',
-        },
-        {
-          title: '工作空间',
-          body: '开发用空间研究。获批的应用说明及图片将在之后添加。',
-        },
-      ],
+      title: '工业尺度。商业精度。',
+      body: 'EPBS 已记录的业务能力涵盖工厂建设、厂房扩建及商业建筑工程。',
     },
     projects: {
+      eyebrow: '05 / 精选项目',
+      title: '精选项目。',
+      body: '浏览 EPBS 项目作品中已记录的工业及商业工程。',
       pendingTitle: '项目信息正在准备中。',
       pendingBody: '项目详情及照片将在核实并批准后展示。',
-      eyebrow: '05 / 精选项目',
-      title: '项目精选。',
-      body: '探索已核实的精选项目。',
       draftTitle: '聚焦项目参考。',
       draftBody:
         '以下为简报中的开发选稿。所有条目均为草稿；项目合作关系、详情及图片均须批准。',
@@ -260,34 +275,43 @@ const content: Localized<HomeContent> = {
       all: '查看所有项目',
     },
     approach: {
-      pendingBody: '经核实的工作流程将在批准后添加。',
-      approvedBody: '逐步了解我们的工作流程。',
       eyebrow: '06 / 工作方式',
-      title: '从简报到建筑空间。',
-      body: '此为有待批准的页面结构建议。这些编辑阶段仅为 EPBS 经核实工作流程的占位内容。',
+      title: '从初次需求沟通到最终交付。',
+      body: '清晰的建筑流程，从了解需求到协调实施与交付。',
+      approvedBody: '从首次沟通到最终交付，整个过程清晰有序。',
+      pendingBody: '经核实的工作流程将在批准后添加。',
       steps: [
-        {
-          title: '简报与范围',
-          body: '获批的需求沟通及范围界定流程将在此说明。',
-        },
-        { title: '规划与协调', body: '获批的规划及协调方式将在此说明。' },
-        { title: '建造与交付', body: '获批的实施及交付流程将在此说明。' },
+        { title: '需求调研', body: '了解项目需求、场地条件与建设目标。' },
+        { title: '规划协调', body: '在实施前协调工作范围、施工顺序与团队配合。' },
+        { title: '施工实施', body: '注重质量、安全与现场记录，统筹推进工程建设。' },
+        { title: '竣工交付', body: '完成并检查工程成果，支持建筑投入使用。' },
       ],
     },
     credentials: {
-      eyebrow: '07 / 资质',
+      eyebrow: '07 / 资质与记录',
       title: '先有证据，再作陈述。',
-      body: '公司文件及认证仅在 EPBS 核实后展示。此开发版本不作任何资质声明。',
-      items: ['公司文件', '认证证书'],
-      pending: '等待经核实的文件',
+      body: 'EPBS 清晰呈现企业成立基础、已记录工程及项目证据，不夸大尚未核实的信息。',
+      items: [
+        {
+          title: '依法成立的企业',
+          body: 'PT. Empat Putra Berlian Sejahtera 于 2018 年成立。',
+        },
+        {
+          title: '已记录的建设成果',
+          body: '工业及商业项目已收录于公司资料。',
+        },
+        {
+          title: '负责任的信息发布',
+          body: '客户名称、项目数据及其他资质信息仅在获批后发布。',
+        },
+      ],
     },
     contact: {
       eyebrow: '08 / 联系我们',
-      title: '一起探讨下一步。',
-      body: '从交流您的建筑需求开始。经核实的联系渠道将在批准后公布。',
-      action: '前往联系页面',
+      title: '欢迎洽谈您的项目。',
+      body: '告诉我们您的建设需求。EPBS 愿与您就工业或商业建筑项目展开交流。',
+      action: '联系 EPBS',
     },
-    illustration: '开发用插图 · 非项目照片',
   },
 };
 export function getHomeContent(locale: Locale) {

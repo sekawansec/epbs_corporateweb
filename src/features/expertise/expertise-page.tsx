@@ -1,13 +1,15 @@
-﻿import { SupportingPage } from '@/components/layout/supporting-page';
+import { SupportingPage } from '@/components/layout/supporting-page';
 import { ScrollShowcase } from '@/components/layout/scroll-showcase';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { assets } from '@/assets/manifest';
+import { company } from '@/content/company';
 import { services } from '@/content/services';
 import { Container } from '@/components/layout/container';
 import { HeroMeta } from '@/components/layout/hero-meta';
 import { ContactCta } from '@/components/layout/contact-cta';
 import { EditorialImage } from '@/components/media/editorial-image';
 import { Breadcrumb } from '@/components/ui/breadcrumb';
+import { SectionHeading } from '@/components/ui/section-heading';
 import { TextLink } from '@/components/ui/text-link';
 import { getDictionary } from '@/i18n/get-dictionary';
 import { preloadCriticalImage } from '@/lib/preload';
@@ -19,10 +21,13 @@ import './expertise.css';
 export function ExpertisePage({ locale }: { locale: Locale }) {
   const d = getDictionary(locale);
   const t = d.supporting.expertise;
-  const hero = { ...assets.homeStructure, priority: 'critical' } as const;
+  const hero = { ...assets.factoryInterior, priority: 'critical' } as const;
   const heroSizes = '100vw';
   preloadCriticalImage(hero, heroSizes);
   const visible = services.filter((service) => service.status === 'verified');
+  const process = company.workProcess.filter(
+    (step) => step.status === 'verified',
+  );
 
   return (
     <SupportingPage
@@ -147,6 +152,27 @@ export function ExpertisePage({ locale }: { locale: Locale }) {
           </ol>
         </Container>
       </section>
+
+      {!!process.length && (
+        <section className="section expertise-process" data-page-section="E-06">
+          <Container>
+            <div data-page-reveal>
+              <SectionHeading title={t.process} />
+            </div>
+            <ol role="list">
+              {process.map((step, index) => (
+                <li key={step.title.en} data-page-reveal>
+                  <span className="caption" aria-hidden="true">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h3>{step.title[locale]}</h3>
+                  <p>{step.description[locale]}</p>
+                </li>
+              ))}
+            </ol>
+          </Container>
+        </section>
+      )}
 
       <div className="expertise-portfolio">
         <Container>

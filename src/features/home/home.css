@@ -36,6 +36,27 @@
 .epbs-home .home-text-mask > span {
   display: block;
 }
+.epbs-home .home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-top: 36px;
+}
+.epbs-home .home-hero-actions .button--primary {
+  background: var(--warm-ivory);
+  border-color: var(--warm-ivory);
+  color: var(--primary);
+}
+.epbs-home .home-hero-actions .button--primary:hover {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--primary);
+}
+.epbs-home .home-hero-actions .button--outline:hover {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--primary);
+}
 .epbs-home .home-hero .hero-credit {
   margin-top: 36px;
 }

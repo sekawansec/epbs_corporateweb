@@ -2,8 +2,8 @@
   "nav": {
     "home": "首页",
     "about": "关于我们",
-    "expertise": "专业领域",
-    "projects": "项目",
+    "expertise": "业务领域",
+    "projects": "项目案例",
     "contact": "联系我们"
   },
   "navigation": "主导航",
@@ -11,28 +11,28 @@
   "skip": "跳至正文",
   "foundation": "第一阶段 · 开发基础",
   "hero": {
-    "eyebrow": "EPBS / 工业建筑",
-    "title": "为下一步奠定基础。",
-    "description": "PT. Empat Putra Berlian Sejahtera。了解我们的公司、专业领域与项目参考。",
-    "cta": "了解 EPBS",
-    "media": "开发用插图 · 等待批准的项目照片"
+    "eyebrow": "EPBS / 建筑与开发",
+    "title": "建设产业空间，推动发展进程。",
+    "description": "EPBS 致力于工业设施及商业项目建设，积累了丰富的工程实践经验。",
+    "cta": "探索项目",
+    "media": "EPBS 工业项目影像记录"
   },
   "pages": {
     "about": {
-      "title": "从清晰的基础开始。",
-      "description": "PT. Empat Putra Berlian Sejahtera（EPBS）。公司介绍、团队与已核实的资质将在编辑批准后添加。"
+      "title": "了解 EPBS。",
+      "description": "PT. Empat Putra Berlian Sejahtera 的公司历程、成立基础与已记录的工程经验。"
     },
     "expertise": {
-      "title": "工业建筑。",
-      "description": "服务范围与技术能力有待 EPBS 核实。"
+      "title": "EPBS 建造什么。",
+      "description": "EPBS 项目资料中记录的工厂建设、厂房扩建和商业建筑。"
     },
     "projects": {
-      "title": "项目参考。",
-      "description": "以下为简报中的参考草稿。项目合作关系、描述及照片均需核实。"
+      "title": "精选项目。",
+      "description": "EPBS 项目作品中已记录的工业及商业工程。"
     },
     "contact": {
-      "title": "开启交流。",
-      "description": "经核实的地址、电子邮箱及电话号码将在 EPBS 批准后添加。"
+      "title": "欢迎洽谈您的项目。",
+      "description": "联系 EPBS，洽谈工业及商业建筑需求。"
     }
   },
   "draft": "草稿 · 未核实",
@@ -59,9 +59,9 @@
     "projectPreview": "项目预览"
   },
   "footer": {
-    "intro": "PT. Empat Putra Berlian Sejahtera。了解我们的公司、工业建筑专业领域及项目参考。",
+    "intro": "一家位于哲帕拉马永的建筑与开发企业，在工业设施及商业建筑方面拥有已记录的工程经验。",
     "explore": "探索",
-    "contactPending": "经核实的联系方式将在 EPBS 批准后发布。",
+    "contactPending": "通过以下经核实的渠道直接联系 EPBS。",
     "instagram": "Instagram",
     "instagramPending": "官方 Instagram 账号有待核实。",
     "rights": "版权所有。"
@@ -71,7 +71,14 @@
     "title": "设计系统展示。",
     "description": "共享组件的参考展示。本区域不会包含在生产导出中。",
     "palette": "品牌色板",
-    "colors": ["森林绿", "炭黑", "暖象牙白", "白色", "翡翠绿", "石灰色"],
+    "colors": [
+      "森林绿",
+      "炭黑",
+      "暖象牙白",
+      "白色",
+      "翡翠绿",
+      "石灰色"
+    ],
     "typography": "字体排版",
     "sample": "空间。结构。目标。",
     "body": "充裕的留白、清晰的层次与建筑韵律。",
@@ -95,15 +102,15 @@
       "pending": "信息有待批准",
       "pendingBody": "本区域将在提供经核实的内容后完善。",
       "development": "开发预览 · 内容尚未核实",
-      "ctaTitle": "清晰的起点。",
-      "ctaBody": "请告诉我们您的建筑需求。经核实的联系渠道正在准备中。",
+      "ctaTitle": "欢迎洽谈您的项目。",
+      "ctaBody": "告诉我们您的建设需求。EPBS 愿与您就工业或商业建筑项目展开交流。",
       "ctaAction": "联系 EPBS",
       "viewAll": "查看所有项目",
       "viewProfile": "公司介绍"
     },
     "about": {
-      "title": "EPBS 的历程",
-      "intro": "一家源自哲帕拉马永的建筑企业，业务经历涵盖工业及商业建筑。",
+      "title": "了解 EPBS",
+      "intro": "一家位于哲帕拉马永的建筑与开发企业，业务经历涵盖工业设施及商业建筑。",
       "overviewBody": "PT. Empat Putra Berlian Sejahtera 于 2018 年成立于哲帕拉马永，是一家建筑与开发企业。公司资料记录了工厂建设、厂房扩建和商业店屋等工程。",
       "story": "阅读公司故事",
       "vision": "愿景",
@@ -118,7 +125,7 @@
       "foundation": "从创立开始",
       "experienceBody": "EPBS 的项目记录覆盖哲帕拉和克拉滕，包括工厂新建、厂房扩建及商业建筑。",
       "field": "施工现场",
-      "fieldBody": "公司资料收录了工厂建设和扩建期间的现场记录，以及完工建筑的照片。",
+      "fieldBody": "公司资料收录了工厂建设和扩建工程的现场记录，以及完工工业建筑的照片。",
       "closing": "了解 EPBS 的建设工作",
       "exploreExpertise": "查看业务能力"
     },
@@ -135,7 +142,7 @@
       "relatedCapabilities": "相关业务"
     },
     "projects": {
-      "title": "项目作品集",
+      "title": "精选项目",
       "intro": "浏览 EPBS 已记录的代表性工程，涵盖工业设施建设与扩建及商业建筑。",
       "collection": "项目展览",
       "featured": "精选项目",
@@ -158,8 +165,8 @@
       "galleryPreviewBody": "这些建筑插图用于展示图库控件，并非本项目的照片。"
     },
     "contact": {
-      "title": "开启交流。",
-      "intro": "通过以下获批渠道联系 EPBS。",
+      "title": "欢迎洽谈您的项目。",
+      "intro": "通过以下联系渠道与 EPBS 取得联系。",
       "methods": "联系方式",
       "telephone": "电话",
       "whatsapp": "WhatsApp",

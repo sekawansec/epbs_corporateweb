@@ -133,6 +133,10 @@ svg {
   width: auto;
   height: 56px;
   max-width: none;
+  transition: filter 300ms;
+}
+.site-header--hero:not(.is-scrolled) .brand img {
+  filter: brightness(0) invert(1);
 }
 .header-actions {
   display: flex;
@@ -661,6 +665,37 @@ article > .text-link {
   font-size: 14px;
   max-width: 34ch;
   margin-bottom: 24px;
+}
+.footer-contact-list {
+  display: grid;
+  gap: 4px;
+  max-width: 34ch;
+}
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 36px;
+  padding-block: 4px;
+  color: #edf2ee;
+  font-size: 14px;
+  line-height: 1.55;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.footer-contact-item svg {
+  flex: none;
+  margin-top: 4px;
+  color: #a7b8ad;
+}
+a.footer-contact-item:hover {
+  text-decoration: underline;
+}
+.footer-address {
+  color: #c5cfc7;
+}
+.footer-contact-list .social-link {
+  margin-top: 8px;
 }
 .footer-connect .language-nav {
   margin-top: 24px;

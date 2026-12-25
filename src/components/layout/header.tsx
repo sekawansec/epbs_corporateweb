@@ -21,7 +21,7 @@ export function Header({ locale }: { locale: Locale }) {
         telephoneFallback: d.ui.telephoneFallback,
         whatsappFallback: d.ui.whatsappFallback,
       }}
-      contacts={getContactLinks(locale)}
+      contacts={getContactLinks()}
       logo={
         <ResponsiveImage asset={assets.logo} locale={locale} sizes="128px" />
       }

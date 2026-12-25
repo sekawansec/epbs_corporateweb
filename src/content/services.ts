@@ -34,7 +34,13 @@ export const services: readonly Service[] = [
       en: ['Factory facility construction', 'Factory building expansion'],
       'zh-cn': ['工厂设施建设', '厂房扩建'],
     },
-    cover: assets.homeStructure,
+    cover: assets.factoryInterior,
+    gallery: [
+      assets.factoryInterior,
+      assets.factoryExterior,
+      assets.hero,
+      assets.project,
+    ],
   },
   {
     id: 'commercial-construction',
@@ -54,7 +60,8 @@ export const services: readonly Service[] = [
       en: ['Construction of commercial shophouse buildings'],
       'zh-cn': ['联排商业店屋建设'],
     },
-    cover: assets.homeDetail,
+    cover: assets.commercialMayong,
+    gallery: [assets.commercialMayong],
   },
 ];
 

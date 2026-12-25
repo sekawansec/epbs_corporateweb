@@ -1,8 +1,8 @@
 {
   "nav": {
     "home": "Beranda",
-    "about": "Tentang",
-    "expertise": "Keahlian",
+    "about": "Tentang Kami",
+    "expertise": "Layanan",
     "projects": "Proyek",
     "contact": "Kontak"
   },
@@ -11,28 +11,28 @@
   "skip": "Langsung ke konten",
   "foundation": "Fase 01 · Fondasi pengembangan",
   "hero": {
-    "eyebrow": "EPBS / Konstruksi industri",
-    "title": "Fondasi untuk langkah berikutnya.",
-    "description": "PT. Empat Putra Berlian Sejahtera. Kenali perusahaan, keahlian, dan referensi proyek kami.",
-    "cta": "Jelajahi EPBS",
-    "media": "Ilustrasi pengembangan · Menunggu foto proyek yang disetujui"
+    "eyebrow": "EPBS / Konstruksi & Pengembangan",
+    "title": "Membangun Industri. Menggerakkan Kemajuan.",
+    "description": "EPBS menghadirkan pengalaman konstruksi bagi fasilitas industri dan proyek komersial.",
+    "cta": "Jelajahi Proyek",
+    "media": "Dokumentasi proyek industri EPBS"
   },
   "pages": {
     "about": {
-      "title": "Berawal dari fondasi yang jelas.",
-      "description": "PT. Empat Putra Berlian Sejahtera (EPBS). Profil perusahaan, tim, dan kredensial terverifikasi akan ditambahkan setelah persetujuan editorial."
+      "title": "Mengenal EPBS.",
+      "description": "Kisah, fondasi, dan rekam jejak terdokumentasi PT. Empat Putra Berlian Sejahtera."
     },
     "expertise": {
-      "title": "Konstruksi industri.",
-      "description": "Lingkup layanan dan kemampuan teknis menunggu verifikasi EPBS."
+      "title": "Pekerjaan konstruksi EPBS.",
+      "description": "Pembangunan pabrik, perluasan pabrik, dan bangunan komersial yang terdokumentasi dalam portofolio EPBS."
     },
     "projects": {
-      "title": "Referensi proyek.",
-      "description": "Entri referensi draf dari brief. Hubungan proyek, deskripsi, dan foto memerlukan verifikasi."
+      "title": "Proyek unggulan.",
+      "description": "Pekerjaan industri dan komersial yang terdokumentasi dalam portofolio EPBS."
     },
     "contact": {
-      "title": "Mulai percakapan.",
-      "description": "Alamat, email, dan nomor telepon terverifikasi akan ditambahkan setelah persetujuan EPBS."
+      "title": "Mari diskusikan proyek Anda.",
+      "description": "Hubungi EPBS untuk kebutuhan konstruksi industri dan komersial."
     }
   },
   "draft": "Draf · Belum diverifikasi",
@@ -59,9 +59,9 @@
     "projectPreview": "Pratinjau proyek"
   },
   "footer": {
-    "intro": "PT. Empat Putra Berlian Sejahtera. Kenali perusahaan, keahlian konstruksi industri, dan referensi proyek kami.",
+    "intro": "Perusahaan konstruksi dan pengembangan yang berbasis di Mayong, Jepara, dengan pengalaman terdokumentasi pada fasilitas industri dan bangunan komersial.",
     "explore": "Jelajahi",
-    "contactPending": "Detail kontak terverifikasi akan diterbitkan setelah persetujuan EPBS.",
+    "contactPending": "Hubungi EPBS langsung melalui saluran terverifikasi berikut.",
     "instagram": "Instagram",
     "instagramPending": "Akun Instagram resmi menunggu verifikasi.",
     "rights": "Hak cipta dilindungi."
@@ -102,15 +102,15 @@
       "pending": "Informasi menunggu persetujuan",
       "pendingBody": "Bagian ini akan dilengkapi setelah konten terverifikasi tersedia.",
       "development": "Pratinjau pengembangan · Konten belum diverifikasi",
-      "ctaTitle": "Titik awal yang jelas.",
-      "ctaBody": "Sampaikan kebutuhan konstruksi Anda. Saluran kontak terverifikasi sedang dipersiapkan.",
+      "ctaTitle": "Mari diskusikan proyek Anda.",
+      "ctaBody": "Sampaikan apa yang ingin Anda bangun. EPBS siap membahas kebutuhan konstruksi industri atau komersial Anda.",
       "ctaAction": "Hubungi EPBS",
       "viewAll": "Lihat semua proyek",
       "viewProfile": "Profil perusahaan"
     },
     "about": {
-      "title": "Kisah EPBS",
-      "intro": "Perusahaan konstruksi dari Mayong, Jepara, dengan rekam jejak pembangunan industri dan komersial.",
+      "title": "Mengenal EPBS",
+      "intro": "Perusahaan konstruksi dan pengembangan yang berbasis di Mayong, Jepara, dengan rekam jejak pembangunan fasilitas industri dan bangunan komersial.",
       "overviewBody": "Berdiri pada 2018, PT. Empat Putra Berlian Sejahtera adalah perusahaan konstruksi dan pengembangan dari Mayong, Jepara. Profil perusahaan mencatat pembangunan dan perluasan pabrik hingga pembangunan rumah toko.",
       "story": "Baca kisah kami",
       "vision": "Visi",
@@ -125,7 +125,7 @@
       "foundation": "Awal perjalanan",
       "experienceBody": "Dokumentasi EPBS mencakup pekerjaan di Jepara dan Klaten, termasuk pembangunan pabrik, perluasan pabrik, dan bangunan komersial.",
       "field": "Di lokasi konstruksi",
-      "fieldBody": "Profil perusahaan memuat dokumentasi pekerjaan pembangunan dan perluasan pabrik, serta foto bangunan yang telah selesai.",
+      "fieldBody": "Profil perusahaan memuat dokumentasi pekerjaan pembangunan dan perluasan pabrik, serta foto bangunan industri yang telah selesai.",
       "closing": "Jelajahi pekerjaan EPBS",
       "exploreExpertise": "Lihat kapabilitas"
     },
@@ -142,8 +142,8 @@
       "relatedCapabilities": "Kapabilitas terkait"
     },
     "projects": {
-      "title": "Portofolio proyek",
-      "intro": "Pilihan pekerjaan EPBS yang terdokumentasi, dari pembangunan dan perluasan pabrik hingga bangunan komersial.",
+      "title": "Proyek unggulan",
+      "intro": "Jelajahi pekerjaan EPBS yang terdokumentasi, dari pembangunan dan perluasan pabrik hingga bangunan komersial.",
       "collection": "Galeri proyek",
       "featured": "Proyek unggulan",
       "empty": "Informasi proyek yang disetujui akan ditambahkan di sini."
@@ -165,8 +165,8 @@
       "galleryPreviewBody": "Ilustrasi arsitektural ini menampilkan kontrol galeri. Ini bukan foto proyek ini."
     },
     "contact": {
-      "title": "Mari mulai percakapan.",
-      "intro": "Hubungi EPBS melalui saluran yang disetujui berikut.",
+      "title": "Mari diskusikan proyek Anda.",
+      "intro": "Hubungi EPBS melalui saluran kontak berikut.",
       "methods": "Metode kontak",
       "telephone": "Telepon",
       "whatsapp": "WhatsApp",

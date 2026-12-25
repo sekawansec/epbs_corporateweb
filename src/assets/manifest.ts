@@ -4,101 +4,141 @@ export const assets: {
   socialPreview: ImageAsset;
   hero: ImageAsset;
   project: ImageAsset;
-  homeStructure: ImageAsset;
-  homeSpace: ImageAsset;
-  homeDetail: ImageAsset;
+  factoryExterior: ImageAsset;
+  factoryInterior: ImageAsset;
+  factoryEntrance: ImageAsset;
+  commercialMayong: ImageAsset;
   // Set only when an approved local video and its poster exist.
   heroVideo?: VideoAsset;
 } = {
   socialPreview: {
     kind: 'image',
-    placeholder: true,
     src: '/images/brand/social-preview.png',
     width: 1200,
     height: 630,
     priority: 'deferred',
     alt: {
-      id: 'EPBS — kartu pratinjau sosial, menunggu persetujuan',
-      en: 'EPBS — social preview artwork, awaiting approval',
-      'zh-cn': 'EPBS — 社交预览图片，有待批准',
+      id: 'EPBS — Membangun Industri. Menggerakkan Kemajuan.',
+      en: 'EPBS — Building Industry. Shaping Progress.',
+      'zh-cn': 'EPBS — 建设产业空间，推动发展进程。',
     },
   },
   logo: {
     kind: 'image',
-    placeholder: true,
-    src: '/images/brand/epbs-development.svg',
+    src: '/images/brand/epbs-logo.svg',
     width: 412,
     height: 239,
     priority: 'critical',
     alt: {
-      id: 'EPBS — identitas sementara',
-      en: 'EPBS — provisional identity',
-      'zh-cn': 'EPBS — 临时标识',
+      id: 'Logo EPBS',
+      en: 'EPBS logo',
+      'zh-cn': 'EPBS 标志',
     },
   },
   hero: {
     kind: 'image',
-    placeholder: true,
-    src: '/images/home/industrial-placeholder.svg',
-    width: 1600,
-    height: 900,
+    src: '/images/projects/industrial-aerial.jpg',
+    width: 1639,
+    height: 791,
     priority: 'critical',
+    variants: [
+      { src: '/images/projects/industrial-aerial-768.webp', width: 768 },
+      { src: '/images/projects/industrial-aerial-1200.webp', width: 1200 },
+      { src: '/images/projects/industrial-aerial-1639.webp', width: 1639 },
+    ],
     alt: {
-      id: 'Ilustrasi arsitektur untuk pengembangan, bukan foto proyek EPBS',
-      en: 'Development architectural illustration, not an EPBS project photograph',
-      'zh-cn': '开发用建筑插图，非 EPBS 项目照片',
+      id: 'Foto aerial fasilitas industri yang terdokumentasi dalam profil EPBS',
+      en: 'Aerial photograph of an industrial facility documented in the EPBS profile',
+      'zh-cn': 'EPBS 公司资料中记载的工业设施航拍照片',
     },
   },
   project: {
     kind: 'image',
-    placeholder: true,
-    src: '/images/projects/project-placeholder.svg',
-    width: 1200,
-    height: 800,
-    priority: 'deferred',
+    src: '/images/projects/industrial-campus-aerial.jpg',
+    width: 1457,
+    height: 608,
+    priority: 'high',
+    variants: [
+      { src: '/images/projects/industrial-campus-aerial-768.webp', width: 768 },
+      {
+        src: '/images/projects/industrial-campus-aerial-1200.webp',
+        width: 1200,
+      },
+      {
+        src: '/images/projects/industrial-campus-aerial-1457.webp',
+        width: 1457,
+      },
+    ],
     alt: {
-      id: 'Placeholder proyek — foto menunggu persetujuan',
-      en: 'Project placeholder — approved photography pending',
-      'zh-cn': '项目占位图 — 等待批准的照片',
+      id: 'Foto aerial kawasan pabrik yang terdokumentasi dalam profil EPBS',
+      en: 'Aerial photograph of a factory campus documented in the EPBS profile',
+      'zh-cn': 'EPBS 公司资料中记载的厂区航拍照片',
     },
   },
-  homeStructure: {
+  factoryExterior: {
     kind: 'image',
-    placeholder: true,
-    src: '/images/home/structure-placeholder.svg',
-    width: 1600,
-    height: 1100,
+    src: '/images/projects/factory-exterior.jpg',
+    width: 1092,
+    height: 648,
     priority: 'normal',
+    variants: [
+      { src: '/images/projects/factory-exterior-640.webp', width: 640 },
+      { src: '/images/projects/factory-exterior-960.webp', width: 960 },
+      { src: '/images/projects/factory-exterior-1092.webp', width: 1092 },
+    ],
     alt: {
-      id: 'Studi struktur — ilustrasi pengembangan, bukan foto proyek EPBS',
-      en: 'Structural study — development illustration, not an EPBS project photo',
-      'zh-cn': '结构研究 — 开发用插图，非 EPBS 项目照片',
+      id: 'Tampak luar bangunan pabrik yang terdokumentasi dalam profil EPBS',
+      en: 'Exterior of a factory building documented in the EPBS profile',
+      'zh-cn': 'EPBS 公司资料中记载的厂房外观',
     },
   },
-  homeSpace: {
+  factoryInterior: {
     kind: 'image',
-    placeholder: true,
-    src: '/images/home/space-placeholder.svg',
-    width: 1600,
-    height: 1100,
+    src: '/images/projects/factory-interior.jpg',
+    width: 1280,
+    height: 576,
     priority: 'normal',
+    variants: [
+      { src: '/images/projects/factory-interior-640.webp', width: 640 },
+      { src: '/images/projects/factory-interior-960.webp', width: 960 },
+      { src: '/images/projects/factory-interior-1280.webp', width: 1280 },
+    ],
     alt: {
-      id: 'Studi ruang — ilustrasi pengembangan, bukan foto proyek EPBS',
-      en: 'Spatial study — development illustration, not an EPBS project photo',
-      'zh-cn': '空间研究 — 开发用插图，非 EPBS 项目照片',
+      id: 'Ruang produksi dan struktur rangka pabrik yang terdokumentasi dalam profil EPBS',
+      en: 'Production space and steel frame structure documented in the EPBS profile',
+      'zh-cn': 'EPBS 公司资料中记载的生产空间及钢构框架',
     },
   },
-  homeDetail: {
+  factoryEntrance: {
     kind: 'image',
-    placeholder: true,
-    src: '/images/home/detail-placeholder.svg',
-    width: 1600,
-    height: 1100,
+    src: '/images/projects/factory-entrance.jpg',
+    width: 1040,
+    height: 643,
     priority: 'normal',
+    variants: [
+      { src: '/images/projects/factory-entrance-640.webp', width: 640 },
+      { src: '/images/projects/factory-entrance-1040.webp', width: 1040 },
+    ],
     alt: {
-      id: 'Studi detail — ilustrasi pengembangan, bukan foto proyek EPBS',
-      en: 'Detail study — development illustration, not an EPBS project photo',
-      'zh-cn': '细节研究 — 开发用插图，非 EPBS 项目照片',
+      id: 'Pintu masuk kawasan industri yang terdokumentasi dalam profil EPBS',
+      en: 'Entrance to an industrial facility documented in the EPBS profile',
+      'zh-cn': 'EPBS 公司资料中记载的工业设施入口',
+    },
+  },
+  commercialMayong: {
+    kind: 'image',
+    src: '/images/projects/mayong-commercial.jpg',
+    width: 872,
+    height: 653,
+    priority: 'normal',
+    variants: [
+      { src: '/images/projects/mayong-commercial-640.webp', width: 640 },
+      { src: '/images/projects/mayong-commercial-872.webp', width: 872 },
+    ],
+    alt: {
+      id: 'Deretan bangunan komersial di Mayong yang terdokumentasi dalam profil EPBS',
+      en: 'Row of commercial buildings in Mayong documented in the EPBS profile',
+      'zh-cn': 'EPBS 公司资料中记载的马永商业建筑',
     },
   },
 };

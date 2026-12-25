@@ -24,9 +24,9 @@ export function Home({ locale }: { locale: Locale }) {
   const d = getDictionary(locale);
   const t = getHomeContent(locale);
   const illustrations = [
-    assets.homeStructure,
-    assets.homeSpace,
-    assets.homeDetail,
+    assets.factoryInterior,
+    assets.factoryExterior,
+    assets.commercialMayong,
   ];
   const verifiedFeatured = projects.filter(
     (project) => project.featured && project.status === 'verified',
@@ -60,6 +60,13 @@ export function Home({ locale }: { locale: Locale }) {
     : isDevelopment
       ? t.approach.steps
       : [];
+  const expertiseScenes = services
+    .filter((service) => service.status === 'verified')
+    .map((service) => ({
+      title: service.title[locale],
+      body: service.description?.[locale] ?? '',
+      image: service.cover,
+    }));
   preloadCriticalImage(assets.heroVideo?.poster ?? assets.hero);
   return (
     <>
@@ -94,10 +101,14 @@ export function Home({ locale }: { locale: Locale }) {
                 <p className="lead" data-hero-detail>
                   {d.hero.description}
                 </p>
-                <div data-hero-detail>
-                  <TextLink href={route(locale, 'about')}>
+                <div className="home-hero-actions" data-hero-detail>
+                  <Button href={route(locale, 'projects')}>
                     {d.hero.cta}
-                  </TextLink>
+                    <ArrowUpRight size={18} aria-hidden="true" />
+                  </Button>
+                  <Button variant="outline" href={route(locale, 'contact')}>
+                    {d.ui.contactUs}
+                  </Button>
                 </div>
                 <p className="caption hero-credit" data-hero-detail>
                   {d.hero.media}
@@ -144,12 +155,14 @@ export function Home({ locale }: { locale: Locale }) {
               <figure className="home-editorial-figure">
                 <div className="home-media-clip" data-editorial-reveal>
                   <ResponsiveImage
-                    asset={assets.homeDetail}
+                    asset={assets.factoryExterior}
                     locale={locale}
                     sizes="(min-width: 1200px) 45vw, 100vw"
                   />
                 </div>
-                <figcaption className="caption">{t.illustration}</figcaption>
+                <figcaption className="caption">
+                  {assets.factoryExterior.alt[locale]}
+                </figcaption>
               </figure>
             </div>
             <span className="home-intro-rule" aria-hidden="true" />
@@ -169,16 +182,10 @@ export function Home({ locale }: { locale: Locale }) {
               />
             </div>
             <dl className="home-highlight-grid">
-              {t.highlights.items.map((item, index) => (
+              {t.highlights.items.map((item) => (
                 <div key={item.title} data-home-reveal>
-                  <dt>
-                    {index === 0
-                      ? company.shortName
-                      : index === 1
-                        ? company.sector[locale]
-                        : item.title}
-                  </dt>
-                  <dd>{index === 0 ? company.name : item.body}</dd>
+                  <dt>{item.title}</dt>
+                  <dd>{item.body}</dd>
                 </div>
               ))}
             </dl>
@@ -195,7 +202,7 @@ export function Home({ locale }: { locale: Locale }) {
               <SectionHeading {...t.expertise} description={t.expertise.body} />
             </div>
             <div className="home-expertise-list">
-              {t.expertise.scenes.map((scene, index) => (
+              {expertiseScenes.map((scene, index) => (
                 <article
                   className="home-expertise-scene"
                   key={scene.title}
@@ -204,30 +211,26 @@ export function Home({ locale }: { locale: Locale }) {
                   <figure>
                     <div className="home-media-clip" data-expertise-media>
                       <ResponsiveImage
-                        asset={illustrations[index]}
+                        asset={scene.image}
                         locale={locale}
                         sizes="(min-width: 1200px) 55vw, 100vw"
                       />
                     </div>
                     <figcaption className="caption">
-                      {t.illustration}
+                      {scene.image.alt[locale]}
                     </figcaption>
                   </figure>
                   <div className="home-expertise-copy" data-expertise-copy>
                     <p className="eyebrow" aria-hidden="true">
-                      {String(index + 1).padStart(2, '0')} / 03
+                      {String(index + 1).padStart(2, '0')} /{' '}
+                      {String(expertiseScenes.length).padStart(2, '0')}
                     </p>
                     <h3>
                       <span className="home-text-mask">
-                        <span data-expertise-title>
-                          {index === 0
-                            ? (services[0]?.title[locale] ?? scene.title)
-                            : scene.title}
-                        </span>
+                        <span data-expertise-title>{scene.title}</span>
                       </span>
                     </h3>
                     <p>{scene.body}</p>
-                    <span className="draft">{d.draft}</span>
                   </div>
                 </article>
               ))}
@@ -322,10 +325,9 @@ export function Home({ locale }: { locale: Locale }) {
                             locale={locale}
                             sizes="(min-width: 1200px) 65vw, 100vw"
                           />
-                          {(project.status === 'draft' ||
-                            project.cover.placeholder) && (
+                          {project.status === 'draft' && (
                             <figcaption className="caption">
-                              {t.illustration}
+                              {d.supporting.common.development}
                             </figcaption>
                           )}
                         </figure>
@@ -373,12 +375,12 @@ export function Home({ locale }: { locale: Locale }) {
                 <article className="home-project-scene">
                   <figure className="home-project-figure">
                     <ResponsiveImage
-                      asset={assets.homeStructure}
+                      asset={assets.factoryInterior}
                       locale={locale}
                       sizes="(min-width: 1200px) 65vw, 100vw"
                     />
                     <figcaption className="caption">
-                      {t.illustration}
+                      {assets.factoryInterior.alt[locale]}
                     </figcaption>
                   </figure>
                   <div className="home-project-copy">
@@ -445,11 +447,11 @@ export function Home({ locale }: { locale: Locale }) {
               </div>
               <ul className="home-credential-list">
                 {t.credentials.items.map((item) => (
-                  <li key={item} data-home-reveal>
+                  <li key={item.title} data-home-reveal>
                     <FileText size={24} strokeWidth={1.25} aria-hidden="true" />
                     <div>
-                      <h3>{item}</h3>
-                      <p>{t.credentials.pending}</p>
+                      <h3>{item.title}</h3>
+                      <p>{item.body}</p>
                     </div>
                   </li>
                 ))}

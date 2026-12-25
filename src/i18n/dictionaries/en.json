@@ -11,28 +11,28 @@
   "skip": "Skip to content",
   "foundation": "Phase 01 · Development foundation",
   "hero": {
-    "eyebrow": "EPBS / Industrial construction",
-    "title": "A foundation for what comes next.",
-    "description": "PT. Empat Putra Berlian Sejahtera. Discover our company, expertise and project references.",
-    "cta": "Explore EPBS",
-    "media": "Development illustration · Approved project photography pending"
+    "eyebrow": "EPBS / Construction & Development",
+    "title": "Building Industry. Shaping Progress.",
+    "description": "EPBS brings construction experience to industrial facilities and commercial projects.",
+    "cta": "Explore Projects",
+    "media": "EPBS industrial project documentation"
   },
   "pages": {
     "about": {
-      "title": "Built on a clear foundation.",
-      "description": "PT. Empat Putra Berlian Sejahtera (EPBS). The company story, team and verified credentials will be added after editorial approval."
+      "title": "Inside EPBS.",
+      "description": "The story, foundation, and documented track record of PT. Empat Putra Berlian Sejahtera."
     },
     "expertise": {
-      "title": "Industrial construction.",
-      "description": "Service scope and technical capabilities await EPBS verification."
+      "title": "What EPBS builds.",
+      "description": "Factory construction, factory expansion, and commercial buildings documented in the EPBS portfolio."
     },
     "projects": {
-      "title": "Project references.",
-      "description": "Draft reference entries from the brief. Project relationships, descriptions and photography require verification."
+      "title": "Featured projects.",
+      "description": "Documented industrial and commercial work from the EPBS portfolio."
     },
     "contact": {
-      "title": "Start a conversation.",
-      "description": "Verified address, email and telephone details will be added after EPBS approval."
+      "title": "Let’s discuss your project.",
+      "description": "Contact EPBS about industrial and commercial construction requirements."
     }
   },
   "draft": "Draft · Unverified",
@@ -59,9 +59,9 @@
     "projectPreview": "Project preview"
   },
   "footer": {
-    "intro": "PT. Empat Putra Berlian Sejahtera. An introduction to our company, industrial construction expertise and project references.",
+    "intro": "A construction and development company based in Mayong, Jepara, with documented experience across industrial facilities and commercial buildings.",
     "explore": "Explore",
-    "contactPending": "Verified contact details will be published after EPBS approval.",
+    "contactPending": "Contact EPBS directly through the verified channels below.",
     "instagram": "Instagram",
     "instagramPending": "Official Instagram account pending verification.",
     "rights": "All rights reserved."
@@ -102,15 +102,15 @@
       "pending": "Information awaiting approval",
       "pendingBody": "This section will be completed when verified content is supplied.",
       "development": "Development preview · Unverified content",
-      "ctaTitle": "A clear starting point.",
-      "ctaBody": "Tell us about your construction requirements. Verified contact channels are being prepared.",
+      "ctaTitle": "Let’s discuss your project.",
+      "ctaBody": "Tell us what you want to build. EPBS is ready to discuss your industrial or commercial construction requirements.",
       "ctaAction": "Contact EPBS",
       "viewAll": "View all projects",
       "viewProfile": "Company profile"
     },
     "about": {
-      "title": "The EPBS story",
-      "intro": "A construction company rooted in Mayong, Jepara, with documented work across industrial and commercial buildings.",
+      "title": "Inside EPBS",
+      "intro": "A construction and development company based in Mayong, Jepara, with documented work across industrial facilities and commercial buildings.",
       "overviewBody": "Founded in 2018, PT. Empat Putra Berlian Sejahtera is a construction and development company from Mayong, Jepara. Its company profile records projects ranging from factory buildings and factory expansions to commercial shophouses.",
       "story": "Read our story",
       "vision": "Vision",
@@ -123,9 +123,9 @@
       "base": "Company base",
       "journey": "Company journey",
       "foundation": "From the foundation",
-      "experienceBody": "EPBS’s documented work spans Jepara and Klaten, including factory construction, plant expansion, and commercial buildings.",
+      "experienceBody": "EPBS’s documented work spans Jepara and Klaten, including factory construction, factory expansion, and commercial buildings.",
       "field": "On the construction site",
-      "fieldBody": "The company profile follows work in progress on factory builds and an expansion, alongside photographs of completed buildings.",
+      "fieldBody": "The company profile documents factory construction and expansion work alongside photographs of completed industrial buildings.",
       "closing": "Explore what EPBS builds",
       "exploreExpertise": "View capabilities"
     },
@@ -142,8 +142,8 @@
       "relatedCapabilities": "Related capabilities"
     },
     "projects": {
-      "title": "Project portfolio",
-      "intro": "A selection of documented EPBS work, from industrial construction and expansion to commercial buildings.",
+      "title": "Featured projects",
+      "intro": "Explore documented EPBS work, from industrial construction and expansion to commercial buildings.",
       "collection": "Project gallery",
       "featured": "Featured project",
       "empty": "Approved project information will be added here."
@@ -165,8 +165,8 @@
       "galleryPreviewBody": "These architectural illustrations demonstrate gallery controls. They are not photographs of this project."
     },
     "contact": {
-      "title": "Let’s start a conversation.",
-      "intro": "Connect with EPBS through the approved channels below.",
+      "title": "Let’s discuss your project.",
+      "intro": "Connect with EPBS through the contact channels below.",
       "methods": "Contact methods",
       "telephone": "Telephone",
       "whatsapp": "WhatsApp",

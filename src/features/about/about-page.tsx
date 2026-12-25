@@ -86,12 +86,12 @@ export function AboutPage({ locale }: { locale: Locale }) {
           <div className="about-story-layout">
             <div className="about-story-media">
               <EditorialImage
-                asset={assets.homeSpace}
+                asset={assets.factoryExterior}
                 locale={locale}
                 sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, 100vw"
               />
               <EditorialImage
-                asset={assets.homeDetail}
+                asset={assets.commercialMayong}
                 locale={locale}
                 sizes="(min-width: 1440px) 310px, (min-width: 900px) 26vw, 60vw"
                 className="about-story-detail"
@@ -168,7 +168,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
                     <EditorialImage
                       asset={
                         entry.image ??
-                        (index % 2 ? assets.homeDetail : assets.homeStructure)
+                        (index % 2 ? assets.commercialMayong : assets.factoryInterior)
                       }
                       locale={locale}
                       sizes={
@@ -246,7 +246,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
               <p>{t.fieldBody}</p>
             </div>
             <EditorialImage
-              asset={assets.homeStructure}
+              asset={assets.factoryInterior}
               locale={locale}
               sizes="(min-width: 1440px) 900px, (min-width: 900px) 68vw, 100vw"
             />
@@ -273,7 +273,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
             </TextLink>
           </div>
           <EditorialImage
-            asset={assets.homeSpace}
+            asset={assets.factoryExterior}
             locale={locale}
             sizes="(min-width: 1440px) 650px, (min-width: 900px) 48vw, 100vw"
           />

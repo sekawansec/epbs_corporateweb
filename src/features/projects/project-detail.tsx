@@ -1,4 +1,4 @@
-﻿import { SupportingPage } from '@/components/layout/supporting-page';
+import { SupportingPage } from '@/components/layout/supporting-page';
 import { HeroMeta } from '@/components/layout/hero-meta';
 import { assets } from '@/assets/manifest';
 import { projects } from '@/content/projects';
@@ -154,9 +154,9 @@ export function ProjectDetail({
             <Gallery
               animatePreview
               images={[
-                assets.homeStructure,
-                assets.homeSpace,
-                assets.homeDetail,
+                assets.factoryInterior,
+                assets.factoryExterior,
+                assets.commercialMayong,
               ]}
               locale={locale}
               labels={d.ui}

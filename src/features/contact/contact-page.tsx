@@ -44,7 +44,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
           methods.some((method) => method.value) ? t.intro : t.pending
         }
         eyebrow={d.nav.contact}
-        image={assets.homeDetail}
+        image={assets.commercialMayong}
         code="C-01"
         metaNumber="04"
       />

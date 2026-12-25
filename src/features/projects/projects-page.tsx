@@ -38,7 +38,7 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
       title: project.translations[locale].title,
       description: project.translations[locale].description,
     }));
-  const heroImage = items[0]?.image ?? {
+  const heroImage = {
     ...assets.project,
     priority: 'critical' as const,
   };
