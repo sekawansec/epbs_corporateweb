@@ -1,4 +1,4 @@
-﻿import { locales, localeLabels } from '@/i18n/config';
+﻿import { defaultLocale, locales, localeLabels } from '@/i18n/config';
 import { explicitLocaleStorageKey } from '@/i18n/locale-preference';
 import { route } from '@/lib/routes';
 
@@ -30,7 +30,9 @@ const redirectScript = [
   '  }',
   '}',
   'if (!selected) selected = supported(navigator.language);',
-  'location.replace(destinations[selected || "en"]);',
+  'location.replace(destinations[selected || ' +
+    JSON.stringify(defaultLocale) +
+    ']);',
   '})();',
 ].join('\n');
 

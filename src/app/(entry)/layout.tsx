@@ -11,7 +11,7 @@ export default function EntryLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={fontVariables}>
+    <html lang="id" className={fontVariables}>
       <body>{children}</body>
     </html>
   );

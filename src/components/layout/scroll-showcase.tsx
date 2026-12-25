@@ -134,11 +134,12 @@ export function ScrollShowcase({
   useLayoutEffect(() => {
     if (!enhanced || !root.current) return;
     const timeline = gsap.timeline();
-    timeline
-      .fromTo(
-        root.current.querySelectorAll(
-          '.showcase-current .showcase-index, .showcase-current h3',
-        ),
+    const currentText = root.current.querySelectorAll(
+      '.showcase-current .showcase-index, .showcase-current h3',
+    );
+    if (currentText.length)
+      timeline.fromTo(
+        currentText,
         { yPercent: 105 },
         {
           yPercent: 0,
@@ -147,11 +148,13 @@ export function ScrollShowcase({
           ease: 'power3.out',
           clearProps: 'transform',
         },
-      )
-      .fromTo(
-        root.current.querySelectorAll(
-          '.showcase-current p, .showcase-current a',
-        ),
+      );
+    const currentCopy = root.current.querySelectorAll(
+      '.showcase-current p, .showcase-current a',
+    );
+    if (currentCopy.length)
+      timeline.fromTo(
+        currentCopy,
         { y: 18, opacity: 0.7 },
         {
           y: 0,
@@ -162,11 +165,13 @@ export function ScrollShowcase({
           clearProps: 'transform,opacity',
         },
         0.18,
-      )
-      .fromTo(
-        root.current.querySelector(
-          '.showcase-media [data-active-slide] .editorial-frame',
-        ),
+      );
+    const activeFrame = root.current.querySelector(
+      '.showcase-media [data-active-slide] .editorial-frame',
+    );
+    if (activeFrame)
+      timeline.fromTo(
+        activeFrame,
         { clipPath: active % 2 ? 'inset(0 0 0 24%)' : 'inset(0 24% 0 0)' },
         {
           clipPath: 'inset(0 0 0 0)',
@@ -175,11 +180,13 @@ export function ScrollShowcase({
           clearProps: 'clipPath',
         },
         0,
-      )
-      .fromTo(
-        root.current.querySelector(
-          '.showcase-media [data-active-slide] figcaption',
-        ),
+      );
+    const activeCaption = root.current.querySelector(
+      '.showcase-media [data-active-slide] figcaption',
+    );
+    if (activeCaption)
+      timeline.fromTo(
+        activeCaption,
         { y: 10 },
         { y: 0, duration: 0.4, ease: 'power2.out', clearProps: 'transform' },
         0.4,
@@ -258,9 +265,7 @@ export function ScrollShowcase({
               aria-hidden={active !== index}
             >
               <EditorialImage
-                asset={
-                  index === 0 ? { ...item.image, priority: 'high' } : item.image
-                }
+                asset={item.image}
                 locale={locale}
                 sizes="(min-width: 1440px) 700px, (min-width: 1100px) 50vw, 100vw"
               />
@@ -276,9 +281,7 @@ export function ScrollShowcase({
           <li className="showcase-step" key={item.number + index}>
             <div className="showcase-step-media">
               <EditorialImage
-                asset={
-                  index === 0 ? { ...item.image, priority: 'high' } : item.image
-                }
+                asset={item.image}
                 locale={locale}
                 sizes="(min-width: 1440px) 800px, (min-width: 768px) 60vw, 100vw"
               />

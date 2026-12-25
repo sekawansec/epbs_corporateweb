@@ -88,7 +88,7 @@ Update draft status only after EPBS approval. Cards, project badges and detail-p
 
 ## Static deployment and validation
 
-`pnpm build` generates `out/`. Serve **that directory** with any static HTTP server; no Next.js process, database, API, image service or runtime middleware is needed. The root document uses an inline browser script to prefer an explicitly saved locale, then the first supported browser language, then English. Navbar language choices use the `epbs:preferred-locale` localStorage key and keep the current page, query and fragment. JavaScript-disabled visitors receive three plain locale links. For a local smoke check:
+`pnpm build` generates `out/`. Serve **that directory** with any static HTTP server; no Next.js process, database, API, image service or runtime middleware is needed. The root document uses an inline browser script to prefer an explicitly saved locale, then the first supported browser language, then Indonesian (the proposal default). Navbar language choices use the `epbs:preferred-locale` localStorage key and keep the current page, query and fragment. JavaScript-disabled visitors receive three plain locale links. The GitHub Pages workflow reads the optional `SITE_URL` repository variable during the build; leave it unset for a non-indexable preview or set it to the approved root HTTPS origin before public launch. For a local smoke check:
 
 ```sh
 python -m http.server 4173 --directory out

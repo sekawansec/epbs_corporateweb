@@ -49,6 +49,10 @@ nav {
   font-family: var(--font-chinese);
   letter-spacing: normal;
 }
+:root:not(:lang(zh-CN)) .language-options [lang='zh-cn'],
+:root:not(:lang(zh-CN)) .language-options [lang='zh-cn'] * {
+  font-family: system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
 @media (min-width: 768px) {
   h1,
   .type-h1 {

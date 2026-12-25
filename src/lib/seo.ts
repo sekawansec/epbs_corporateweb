@@ -4,7 +4,7 @@ import { site, getSiteOrigin } from '@/config/site';
 import { company } from '@/content/company';
 import { projects } from '@/content/projects';
 import { services } from '@/content/services';
-import { locales } from '@/i18n/config';
+import { defaultLocale, locales } from '@/i18n/config';
 import { route, type PagePath } from './routes';
 import type { Locale } from '@/types/locale';
 const ogLocales: Record<Locale, string> = {
@@ -82,9 +82,9 @@ export function createPageMetadata(
 }
 export function createEntryMetadata(): Metadata {
   const origin = getSiteOrigin();
-  const base = createPageMetadata('en', '', {
+  const base = createPageMetadata(defaultLocale, '', {
     title: site.companyName,
-    description: company.sector.en,
+    description: company.sector[defaultLocale],
   });
   return {
     ...base,
