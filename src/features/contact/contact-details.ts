@@ -35,7 +35,7 @@ export function getContactDetails(locale: Locale) {
         : null,
     email:
       email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
-        ? { href: `mailto:${encodeURIComponent(email)}`, text: email }
+        ? { href: `mailto:${email}`, text: email }
         : null,
     address: site.contacts.officeAddress?.[locale] ?? null,
     directions: publicHttps(site.contacts.directionsUrl),

@@ -82,6 +82,7 @@ export function createPageMetadata(
 }
 export function createEntryMetadata(): Metadata {
   const origin = getSiteOrigin();
+  const description = `${site.companyName} — ${company.sector[defaultLocale]}`;
   const base = createPageMetadata(defaultLocale, '', {
     title: site.companyName,
     description: company.sector[defaultLocale],
@@ -89,7 +90,7 @@ export function createEntryMetadata(): Metadata {
   return {
     ...base,
     title: { absolute: site.companyName },
-    description: site.companyName,
+    description,
     alternates: origin
       ? {
           canonical: new URL('/', origin).href,
@@ -99,12 +100,12 @@ export function createEntryMetadata(): Metadata {
     twitter: {
       ...base.twitter,
       title: site.companyName,
-      description: site.companyName,
+      description,
     },
     openGraph: {
       ...base.openGraph,
       title: site.companyName,
-      description: site.companyName,
+      description,
       url: origin ? new URL('/', origin).href : undefined,
     },
   };
@@ -145,7 +146,7 @@ export function createRobots(): MetadataRoute.Robots {
         rules: {
           userAgent: '*',
           allow: '/',
-          disallow: ['/404.html', '/_not-found/'],
+          disallow: ['/404', '/404.html', '/_not-found/'],
         },
         sitemap: new URL('/sitemap.xml', origin).href,
       }

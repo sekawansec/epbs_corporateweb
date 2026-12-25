@@ -3,9 +3,13 @@ import { fontVariables } from '@/config/fonts';
 import '@/styles/globals.css';
 export default function GlobalNotFound() {
   return (
-    <html lang="en" className={fontVariables}>
+    <html lang="en" dir="ltr" className={fontVariables}>
       <head>
         <title>404 | EPBS</title>
+        <meta
+          name="description"
+          content="The requested EPBS page could not be found."
+        />
         <meta name="robots" content="noindex" />
       </head>
       <body>

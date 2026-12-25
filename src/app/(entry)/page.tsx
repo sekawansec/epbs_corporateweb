@@ -1,4 +1,4 @@
-﻿import { defaultLocale, locales, localeLabels } from '@/i18n/config';
+import { defaultLocale, locales, localeLabels } from '@/i18n/config';
 import { explicitLocaleStorageKey } from '@/i18n/locale-preference';
 import { route } from '@/lib/routes';
 

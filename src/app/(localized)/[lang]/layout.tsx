@@ -36,6 +36,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale === 'zh-cn' ? 'zh-CN' : locale}
+      dir="ltr"
       className={fontVariables}
     >
       <body>

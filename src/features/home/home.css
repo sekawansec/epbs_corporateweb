@@ -548,6 +548,10 @@
   .epbs-home .home-hero .hero-title {
     font-size: clamp(3.1rem, 12vw, 4.8rem);
   }
+  .epbs-home .home-hero .hero-title:lang(zh-CN) {
+    font-size: clamp(2.25rem, 11vw, 3.2rem);
+    letter-spacing: normal;
+  }
   .epbs-home .home-project-copy h3 {
     font-size: clamp(2rem, 8vw, 3.5rem);
   }
