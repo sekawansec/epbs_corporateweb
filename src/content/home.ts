@@ -40,8 +40,8 @@ const content: Localized<HomeContent> = {
     },
     highlights: {
       eyebrow: '03 / Company highlights',
-      title: 'A track record presented with discipline.',
-      body: 'The EPBS portfolio focuses on documented work across Jepara and Klaten, presenting clear evidence before broad claims.',
+      title: 'Built work across Central Java.',
+      body: 'EPBS’s documented portfolio includes industrial construction, factory expansion, and commercial buildings in Jepara and Klaten.',
       items: [
         {
           title: '2018',
@@ -104,8 +104,8 @@ const content: Localized<HomeContent> = {
     },
     credentials: {
       eyebrow: '07 / Credentials',
-      title: 'Evidence before claims.',
-      body: 'EPBS communicates its foundation, documented work, and project evidence clearly, without inflating unverified claims.',
+      title: 'A foundation clients can verify.',
+      body: 'Founded in 2018, EPBS presents its legal foundation, documented work, and project record with clarity.',
       items: [
         {
           title: 'Founded as a legal entity',
@@ -116,8 +116,8 @@ const content: Localized<HomeContent> = {
           body: 'Industrial and commercial projects are recorded in the company profile.',
         },
         {
-          title: 'Responsible publication',
-          body: 'Client names, project figures, and additional credentials are published only after approval.',
+          title: 'Central Java base',
+          body: 'EPBS is based in Mayong, Jepara, with documented work in Jepara and Klaten.',
         },
       ],
     },
@@ -140,8 +140,8 @@ const content: Localized<HomeContent> = {
     },
     highlights: {
       eyebrow: '03 / Sorotan perusahaan',
-      title: 'Rekam jejak yang disampaikan dengan disiplin.',
-      body: 'Portofolio EPBS berfokus pada pekerjaan terdokumentasi di Jepara dan Klaten, dengan bukti yang jelas sebelum klaim yang luas.',
+      title: 'Karya terbangun di Jawa Tengah.',
+      body: 'Portofolio EPBS yang terdokumentasi mencakup pembangunan industri, perluasan pabrik, dan bangunan komersial di Jepara dan Klaten.',
       items: [
         {
           title: '2018',
@@ -204,8 +204,8 @@ const content: Localized<HomeContent> = {
     },
     credentials: {
       eyebrow: '07 / Kredensial',
-      title: 'Bukti sebelum klaim.',
-      body: 'EPBS menyampaikan fondasi perusahaan, pekerjaan terdokumentasi, dan bukti proyek secara jelas tanpa memperbesar klaim yang belum diverifikasi.',
+      title: 'Fondasi yang dapat diverifikasi klien.',
+      body: 'Berdiri pada 2018, EPBS menyampaikan fondasi hukum, pekerjaan terdokumentasi, dan rekam jejak proyeknya dengan jelas.',
       items: [
         {
           title: 'Berdiri sebagai badan hukum',
@@ -216,8 +216,8 @@ const content: Localized<HomeContent> = {
           body: 'Proyek industri dan komersial tercatat dalam profil perusahaan.',
         },
         {
-          title: 'Publikasi yang bertanggung jawab',
-          body: 'Nama klien, angka proyek, dan kredensial tambahan hanya diterbitkan setelah disetujui.',
+          title: 'Berbasis di Jawa Tengah',
+          body: 'EPBS berbasis di Mayong, Jepara, dengan pekerjaan terdokumentasi di Jepara dan Klaten.',
         },
       ],
     },
@@ -240,8 +240,8 @@ const content: Localized<HomeContent> = {
     },
     highlights: {
       eyebrow: '03 / 公司要点',
-      title: '以严谨方式呈现工程业绩。',
-      body: 'EPBS 的项目作品聚焦哲帕拉与克拉滕已记录的工程，以清晰的项目证据体现企业实力。',
+      title: '中爪哇已建成的工程记录。',
+      body: 'EPBS 已记录的项目作品包括哲帕拉与克拉滕的工业建设、厂房扩建和商业建筑。',
       items: [
         {
           title: '2018',
@@ -289,8 +289,8 @@ const content: Localized<HomeContent> = {
     },
     credentials: {
       eyebrow: '07 / 资质与记录',
-      title: '先有证据，再作陈述。',
-      body: 'EPBS 清晰呈现企业成立基础、已记录工程及项目证据，不夸大尚未核实的信息。',
+      title: '可供客户核实的企业基础。',
+      body: 'EPBS 成立于 2018 年，清晰呈现其法律主体、已记录工程与项目经验。',
       items: [
         {
           title: '依法成立的企业',
@@ -301,8 +301,8 @@ const content: Localized<HomeContent> = {
           body: '工业及商业项目已收录于公司资料。',
         },
         {
-          title: '负责任的信息发布',
-          body: '客户名称、项目数据及其他资质信息仅在获批后发布。',
+          title: '立足中爪哇',
+          body: 'EPBS 位于哲帕拉马永，已记录的工程覆盖哲帕拉与克拉滕。',
         },
       ],
     },

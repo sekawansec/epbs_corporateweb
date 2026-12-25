@@ -8,7 +8,9 @@ import { ProjectDetail } from '@/features/projects/project-detail';
 type Props = { params: Promise<{ lang: string; slug: string }> };
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return projects.map(({ slug }) => ({ slug }));
+  return projects
+    .filter(({ status }) => canDisplayContent(status))
+    .map(({ slug }) => ({ slug }));
 }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = await resolveLocale(params),
