@@ -52,11 +52,21 @@ export function HeaderNavigation({
       const hero = home
         ? document.querySelector<HTMLElement>('.home-hero')
         : null;
+      const introduction = home
+        ? document.querySelector<HTMLElement>('.home-introduction')
+        : null;
+      const headerHeight = header.current?.offsetHeight ?? 88;
+      // The pinned/scaled hero's bottom no longer marks the handoff. Use the
+      // following section's natural position, with one header of lead-in so
+      // the navbar changes tone before the hero reveals the light surface.
       setScrolled(
-        hero
-          ? hero.getBoundingClientRect().bottom <=
-              (header.current?.offsetHeight ?? 88)
-          : window.scrollY > 32,
+        introduction
+          ? window.scrollY > 0 &&
+              introduction.getBoundingClientRect().top <=
+                window.innerHeight + headerHeight
+          : hero
+            ? hero.getBoundingClientRect().bottom <= headerHeight
+            : window.scrollY > 32,
       );
     };
     update();
