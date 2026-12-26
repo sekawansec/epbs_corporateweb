@@ -24,6 +24,7 @@ export function mountHomeMotion(root: HTMLElement) {
       },
       ({ conditions }) => {
         if (!conditions?.motion) return;
+        let removeHeroFocus = () => {};
         const hero = root.querySelector<HTMLElement>('.home-hero');
         const heroTransition = root.querySelector<HTMLElement>(
           '[data-hero-transition]',
@@ -50,6 +51,7 @@ export function mountHomeMotion(root: HTMLElement) {
           timeline: gsap.core.Timeline,
           target: HTMLElement | null,
           at: number,
+          reversible = false,
         ) => {
           if (!target) return;
           timeline.fromTo(
@@ -59,7 +61,7 @@ export function mountHomeMotion(root: HTMLElement) {
               yPercent: 0,
               duration: 0.85,
               ease: 'power3.out',
-              clearProps: 'transform',
+              clearProps: reversible ? undefined : 'transform',
             },
             at,
           );
@@ -70,6 +72,7 @@ export function mountHomeMotion(root: HTMLElement) {
           at: number,
           x = 0,
           y = 14,
+          reversible = false,
         ) => {
           if (!targets.length) return;
           timeline.fromTo(
@@ -82,7 +85,7 @@ export function mountHomeMotion(root: HTMLElement) {
               duration: 0.58,
               stagger: 0.09,
               ease: 'power2.out',
-              clearProps: 'opacity,transform',
+              clearProps: reversible ? undefined : 'opacity,transform',
             },
             at,
           );
@@ -114,47 +117,69 @@ export function mountHomeMotion(root: HTMLElement) {
             16,
           );
         }
-        if (heroTransition && conditions.desktop) {
-          const image =
-            heroTransition.querySelector<HTMLElement>('[data-hero-media]');
-          const copy = heroTransition.querySelector<HTMLElement>('.hero-copy');
-          if (image)
-            gsap.fromTo(
-              image,
-              { yPercent: -2.5 },
-              {
-                yPercent: 2.5,
-                ease: 'none',
-                scrollTrigger: {
-                  trigger: heroTransition,
-                  start: 'top top',
-                  end: 'bottom top',
-                  scrub: 0.45,
-                  invalidateOnRefresh: true,
-                },
-              },
-            );
-          if (copy)
-            gsap.fromTo(
-              copy,
-              { yPercent: 0 },
-              {
-                yPercent: -12,
-                ease: 'none',
-                scrollTrigger: {
-                  trigger: heroTransition,
-                  start: 'top top',
-                  end: 'bottom top',
-                  scrub: 0.45,
-                  invalidateOnRefresh: true,
-                },
-              },
-            );
+        const heroPin =
+          !!hero &&
+          !!heroTransition &&
+          !location.hash &&
+          !hero.querySelector(':focus-visible') &&
+          heroTransition.getBoundingClientRect().bottom > 0;
+        if (heroPin && hero && heroTransition) {
+          // Natural scrolling exposes all copy before a tall hero is pinned.
+          // Pin the wrapper so the hero's scale never transforms the pin itself.
+          const handoff = gsap.timeline({
+            scrollTrigger: {
+              trigger: heroTransition,
+              start: () =>
+                hero.offsetHeight > window.innerHeight
+                  ? 'bottom bottom'
+                  : 'top top',
+              end: () => `+=${Math.min(hero.offsetHeight, window.innerHeight)}`,
+              pin: true,
+              pinSpacing: false,
+              scrub: true,
+              anticipatePin: 1,
+              invalidateOnRefresh: true,
+            },
+          });
+          handoff
+            .fromTo(
+              hero,
+              { scale: 1, opacity: 1, transformOrigin: 'center bottom' },
+              { scale: 0.7, opacity: 0.5, duration: 0.9, ease: 'none' },
+            )
+            .to(hero, { opacity: 0, duration: 0.1, ease: 'none' });
+          // Keyboard focus must never land on a faded or covered hero control.
+          const exposeHero = (event: FocusEvent) => {
+            if (
+              !(event.target instanceof Element) ||
+              !event.target.matches(':focus-visible')
+            )
+              return;
+            handoff.scrollTrigger?.kill();
+            handoff.revert();
+          };
+          hero.addEventListener('focusin', exposeHero);
+          removeHeroFocus = () =>
+            hero.removeEventListener('focusin', exposeHero);
         }
 
         const introduction =
           root.querySelector<HTMLElement>('.home-introduction');
-        const introductionTimeline = fromSection(introduction);
+        // Preserve the introduction's existing desktop behavior independently
+        // of the hero pin, which also runs on touch and small viewports.
+        const scrubIntroduction = heroPin && !!conditions.desktop;
+        const introductionTimeline =
+          scrubIntroduction && introduction
+            ? gsap.timeline({
+                scrollTrigger: {
+                  trigger: introduction,
+                  start: 'top bottom',
+                  end: 'top 62%',
+                  scrub: true,
+                  invalidateOnRefresh: true,
+                },
+              })
+            : fromSection(introduction);
         if (introduction && introductionTimeline) {
           revealText(
             introductionTimeline,
@@ -162,11 +187,13 @@ export function mountHomeMotion(root: HTMLElement) {
             0,
             -20,
             0,
+            scrubIntroduction,
           );
           revealLine(
             introductionTimeline,
             introduction.querySelector('[data-mask-line]'),
             0.12,
+            scrubIntroduction,
           );
           revealText(
             introductionTimeline,
@@ -176,6 +203,7 @@ export function mountHomeMotion(root: HTMLElement) {
             0.38,
             -18,
             0,
+            scrubIntroduction,
           );
           const frame = introduction.querySelector<HTMLElement>(
             '[data-editorial-reveal]',
@@ -188,7 +216,7 @@ export function mountHomeMotion(root: HTMLElement) {
                 clipPath: 'inset(0% 0% 0% 0%)',
                 duration: 1.05,
                 ease: 'power3.out',
-                clearProps: 'clipPath',
+                clearProps: scrubIntroduction ? undefined : 'clipPath',
               },
               0.12,
             );
@@ -198,6 +226,7 @@ export function mountHomeMotion(root: HTMLElement) {
             0.78,
             0,
             9,
+            scrubIntroduction,
           );
           const line =
             introduction.querySelector<HTMLElement>('.home-intro-rule');
@@ -619,6 +648,7 @@ export function mountHomeMotion(root: HTMLElement) {
         root.addEventListener('focusin', exposeFocused);
         refresh();
         return () => {
+          removeHeroFocus();
           root.removeEventListener('focusin', exposeFocused);
           restoreProjectScene();
           restoreProjectScene = () => {};

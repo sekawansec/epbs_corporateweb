@@ -92,30 +92,32 @@ svg {
 /* Fixed height avoids content movement as the header changes tone. */
 .site-header {
   --header-height: 80px;
+  --header-foreground: var(--primary);
+  --header-tone-transition: 300ms ease;
   height: var(--header-height);
   position: sticky;
   top: 0;
   z-index: 30;
   background: var(--background);
-  color: var(--primary);
+  color: var(--header-foreground);
   border-bottom: 1px solid var(--border);
   transition:
-    background-color 300ms,
-    color 300ms,
-    border-color 300ms;
+    background-color var(--header-tone-transition),
+    color var(--header-tone-transition),
+    border-color var(--header-tone-transition);
 }
 .site-header--hero {
+  --header-foreground: var(--white);
   margin-bottom: calc(-1 * var(--header-height));
   background: transparent;
-  color: var(--white);
   border-color: rgb(255 255 255 / 24%);
 }
 .site-header--hero:not(.is-scrolled) :focus-visible {
   outline-color: var(--white);
 }
 .site-header.is-scrolled {
+  --header-foreground: var(--primary);
   background: var(--background);
-  color: var(--primary);
   border-color: var(--border);
 }
 .header-inner {
@@ -137,7 +139,7 @@ svg {
   width: auto;
   height: 56px;
   max-width: none;
-  transition: filter 300ms;
+  transition: filter var(--header-tone-transition);
 }
 .site-header--hero:not(.is-scrolled) .brand img {
   filter: brightness(0) invert(1);
@@ -184,6 +186,19 @@ svg {
   padding: 10px 16px;
   margin-inline-end: 4px;
   white-space: nowrap;
+  color: var(--header-foreground);
+  border-color: var(--header-foreground);
+  transition:
+    background-color var(--header-tone-transition),
+    color var(--header-tone-transition),
+    border-color var(--header-tone-transition);
+}
+.site-header > .header-inner :is(.icon-button, .language-trigger) {
+  transition: border-color var(--header-tone-transition);
+}
+.site-header > .header-inner :is(.icon-button, .language-trigger):hover,
+.site-header > .header-inner .language-selector[open] > .language-trigger {
+  border-color: var(--header-foreground);
 }
 .site-header .header-contact-button:hover,
 .site-header .header-contact-button[aria-current] {
