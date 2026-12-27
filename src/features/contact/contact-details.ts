@@ -21,6 +21,15 @@ function displayTelephone(value: string) {
 export function getContactDetails(locale: Locale) {
   const links = getContactLinks();
   const email = site.contacts.email;
+  const officeAddress = site.contacts.officeAddress;
+  // Use the supplied office address as the destination, never inferred coordinates.
+  const directions = officeAddress?.id
+    ? new URL('https://www.google.com/maps/dir/')
+    : null;
+  if (directions && officeAddress) {
+    directions.searchParams.set('api', '1');
+    directions.searchParams.set('destination', officeAddress.id);
+  }
   return {
     telephone:
       links.telephone && site.contacts.telephone
@@ -37,8 +46,8 @@ export function getContactDetails(locale: Locale) {
       email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
         ? { href: `mailto:${email}`, text: email }
         : null,
-    address: site.contacts.officeAddress?.[locale] ?? null,
-    directions: publicHttps(site.contacts.directionsUrl),
+    address: officeAddress?.[locale] ?? null,
+    directions: directions?.href ?? null,
     instagram: publicHttps(site.instagram),
   };
 }

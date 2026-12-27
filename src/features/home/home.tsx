@@ -155,13 +155,13 @@ export function Home({ locale }: { locale: Locale }) {
               <figure className="home-editorial-figure">
                 <div className="home-media-clip" data-editorial-reveal>
                   <ResponsiveImage
-                    asset={assets.factoryExterior}
+                    asset={assets.residenceTerrace}
                     locale={locale}
                     sizes="(min-width: 1200px) 45vw, 100vw"
                   />
                 </div>
                 <figcaption className="caption">
-                  {assets.factoryExterior.alt[locale]}
+                  {assets.residenceTerrace.alt[locale]}
                 </figcaption>
               </figure>
             </div>
@@ -414,19 +414,33 @@ export function Home({ locale }: { locale: Locale }) {
               )}
             </div>
             {!!approachSteps.length && (
-              <ol className="home-approach-steps">
-                {approachSteps.map((step, index) => (
-                  <li key={step.title} data-home-reveal>
-                    <span className="home-step-number" aria-hidden="true">
-                      {String(index + 1).padStart(2, '0')}
-                    </span>
-                    <div>
-                      <h3>{step.title}</h3>
-                      <p>{step.body}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
+              <div className="home-approach-layout">
+                <figure>
+                  <div className="home-media-clip" data-editorial-reveal>
+                    <ResponsiveImage
+                      asset={assets.constructionFrame}
+                      locale={locale}
+                      sizes="(min-width: 1200px) 40vw, 100vw"
+                    />
+                  </div>
+                  <figcaption className="caption">
+                    {assets.constructionFrame.alt[locale]}
+                  </figcaption>
+                </figure>
+                <ol className="home-approach-steps">
+                  {approachSteps.map((step, index) => (
+                    <li key={step.title} data-home-reveal>
+                      <span className="home-step-number" aria-hidden="true">
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                      <div>
+                        <h3>{step.title}</h3>
+                        <p>{step.body}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
             )}
           </Container>
         </Section>

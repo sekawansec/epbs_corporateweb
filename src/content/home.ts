@@ -30,13 +30,13 @@ interface HomeContent {
 const content: Localized<HomeContent> = {
   en: {
     hero: {
-      lines: ['Building Industry.', 'Shaping Progress.'],
+      lines: ['Construction &', 'Property Development.'],
       scroll: 'Discover EPBS',
     },
     introduction: {
       eyebrow: '02 / Introduction',
-      title: 'Construction and development grounded in real work.',
-      body: 'PT. Empat Putra Berlian Sejahtera (EPBS) is a construction and development company based in Mayong, Jepara. Founded in 2018, the company brings documented experience across industrial facilities and commercial buildings.',
+      title: 'Construction and property development in Jepara.',
+      body: 'PT. Empat Putra Berlian Sejahtera (EPBS) was founded in 2018 in Mayong, Jepara. Working in construction and property development, EPBS has a track record of factory construction, industrial facility expansion, and commercial shophouses in Central Java.',
     },
     highlights: {
       eyebrow: '03 / Company highlights',
@@ -59,8 +59,8 @@ const content: Localized<HomeContent> = {
     },
     expertise: {
       eyebrow: '04 / Expertise',
-      title: 'Industrial scale. Commercial precision.',
-      body: 'Documented EPBS capabilities cover factory construction, factory expansion, and commercial building work.',
+      title: 'Construction and property development',
+      body: 'Explore EPBS’s industrial and commercial construction experience, or contact us to discuss a property development partnership.',
     },
     projects: {
       eyebrow: '05 / Featured projects',
@@ -123,20 +123,20 @@ const content: Localized<HomeContent> = {
     },
     contact: {
       eyebrow: '08 / Contact',
-      title: 'Let’s discuss your project.',
-      body: 'Tell us what you want to build. EPBS is ready to start the conversation about your industrial or commercial construction requirements.',
+      title: 'Talk to us about construction and property.',
+      body: 'Contact EPBS for construction services, property development partnerships, or enquiries about opportunities to rent or buy property.',
       action: 'Contact EPBS',
     },
   },
   id: {
     hero: {
-      lines: ['Membangun Industri.', 'Menggerakkan Kemajuan.'],
+      lines: ['Konstruksi &', 'Pengembangan Properti.'],
       scroll: 'Kenali EPBS',
     },
     introduction: {
       eyebrow: '02 / Perkenalan',
-      title: 'Konstruksi dan pengembangan yang berakar pada pekerjaan nyata.',
-      body: 'PT. Empat Putra Berlian Sejahtera (EPBS) adalah perusahaan konstruksi dan pengembangan yang berbasis di Mayong, Jepara. Berdiri pada 2018, perusahaan memiliki pengalaman terdokumentasi pada fasilitas industri dan bangunan komersial.',
+      title: 'Konstruksi dan pengembangan properti di Jepara.',
+      body: 'PT. Empat Putra Berlian Sejahtera (EPBS) berdiri pada 2018 di Mayong, Jepara. Bergerak di bidang konstruksi dan pengembangan properti, EPBS memiliki rekam jejak pembangunan pabrik, perluasan fasilitas industri, dan rumah toko di Jawa Tengah.',
     },
     highlights: {
       eyebrow: '03 / Sorotan perusahaan',
@@ -159,8 +159,8 @@ const content: Localized<HomeContent> = {
     },
     expertise: {
       eyebrow: '04 / Keahlian',
-      title: 'Skala industri. Presisi komersial.',
-      body: 'Kapabilitas EPBS yang terdokumentasi mencakup pembangunan pabrik, perluasan pabrik, dan pekerjaan bangunan komersial.',
+      title: 'Konstruksi dan pengembangan properti',
+      body: 'Lihat pengalaman konstruksi industri dan komersial EPBS, atau hubungi kami untuk membahas kerja sama pengembangan properti.',
     },
     projects: {
       eyebrow: '05 / Proyek unggulan',
@@ -223,20 +223,20 @@ const content: Localized<HomeContent> = {
     },
     contact: {
       eyebrow: '08 / Kontak',
-      title: 'Mari diskusikan proyek Anda.',
-      body: 'Sampaikan apa yang ingin Anda bangun. EPBS siap memulai percakapan tentang kebutuhan konstruksi industri atau komersial Anda.',
+      title: 'Bicarakan kebutuhan konstruksi dan properti Anda.',
+      body: 'Hubungi EPBS untuk kebutuhan jasa konstruksi, kerja sama pengembangan properti, atau pertanyaan mengenai peluang sewa dan pembelian properti.',
       action: 'Hubungi EPBS',
     },
   },
   'zh-cn': {
     hero: {
-      lines: ['建设产业空间，', '推动发展进程。'],
+      lines: ['建筑工程与', '房地产开发。'],
       scroll: '了解 EPBS',
     },
     introduction: {
       eyebrow: '02 / 公司介绍',
-      title: '立足实际工程的建筑与开发。',
-      body: 'PT. Empat Putra Berlian Sejahtera（EPBS）是一家位于哲帕拉马永的建筑与开发企业。公司成立于 2018 年，在工业设施及商业建筑方面拥有已记录的工程经验。',
+      title: '立足哲帕拉，从事建筑工程与房地产开发。',
+      body: 'PT. Empat Putra Berlian Sejahtera（EPBS）于 2018 年成立于哲帕拉马永，从事建筑工程与房地产开发。公司在中爪哇拥有工厂建设、工业设施扩建及商业店屋建设经验。',
     },
     highlights: {
       eyebrow: '03 / 公司要点',
@@ -259,8 +259,8 @@ const content: Localized<HomeContent> = {
     },
     expertise: {
       eyebrow: '04 / 专业领域',
-      title: '工业尺度。商业精度。',
-      body: 'EPBS 已记录的业务能力涵盖工厂建设、厂房扩建及商业建筑工程。',
+      title: '建筑工程与房地产开发',
+      body: '了解 EPBS 的工业与商业建筑经验，或联系我们洽谈房地产开发合作。',
     },
     projects: {
       eyebrow: '05 / 精选项目',
@@ -314,8 +314,8 @@ const content: Localized<HomeContent> = {
     },
     contact: {
       eyebrow: '08 / 联系我们',
-      title: '欢迎洽谈您的项目。',
-      body: '告诉我们您的建设需求。EPBS 愿与您就工业或商业建筑项目展开交流。',
+      title: '与我们洽谈建筑及物业需求。',
+      body: '欢迎联系 EPBS，洽谈建筑施工服务、房地产开发合作，或咨询物业租赁与购买机会。',
       action: '联系 EPBS',
     },
   },

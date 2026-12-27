@@ -34,13 +34,8 @@ export const services: readonly Service[] = [
       en: ['Factory facility construction', 'Factory building expansion'],
       'zh-cn': ['工厂设施建设', '厂房扩建'],
     },
-    cover: assets.factoryInterior,
-    gallery: [
-      assets.factoryInterior,
-      assets.factoryExterior,
-      assets.hero,
-      assets.project,
-    ],
+    cover: assets.clientFactory,
+    gallery: [assets.roofStructure, assets.clientFactoryInterior],
   },
   {
     id: 'commercial-construction',
@@ -62,6 +57,23 @@ export const services: readonly Service[] = [
     },
     cover: assets.commercialMayong,
     gallery: [assets.commercialMayong],
+  },
+  {
+    id: 'property-development',
+    // The client confirms this business area; no specific development or offer is asserted.
+    status: 'verified',
+    title: {
+      id: 'Pengembangan properti',
+      en: 'Property development',
+      'zh-cn': '房地产开发',
+    },
+    description: {
+      id: 'Hubungi EPBS untuk membahas kerja sama pengembangan properti atau menanyakan peluang sewa dan pembelian properti.',
+      en: 'Contact EPBS to discuss a property development partnership or enquire about opportunities to rent or buy property.',
+      'zh-cn': '欢迎联系 EPBS，洽谈房地产开发合作，或咨询物业租赁与购买机会。',
+    },
+    scope: null,
+    cover: assets.clientResidence,
   },
 ];
 
