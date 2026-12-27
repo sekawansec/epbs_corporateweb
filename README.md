@@ -59,9 +59,7 @@ Motion durations are 200ms, 450ms and 900ms. Reduced-motion CSS is provided. No 
 
 ## Fonts
 
-`src/config/fonts.ts` uses `next/font/google` to self-host Manrope for headings and Inter for body/UI text. Simplified Chinese uses `src/assets/fonts/noto-sans-sc-cn.woff2`, a variable-weight subset derived from the open-license Noto Sans CJK SC font for the Chinese copy currently present in the repository; its OFL license is preserved beside the font. Latin fonts are preloaded. The Chinese font is intentionally not preloaded, but it is a single small subset instead of the full multi-megabyte CJK font.
-
-Visitors never make runtime requests to Google Fonts. A build environment needs network access the first time the Latin Google fonts are resolved. If Chinese copy changes, verify the subset’s glyph coverage and regenerate or replace it with a complete licensed font before release.
+Latin heading and body stacks are centralized in `src/styles/typography.css`: installed Manrope/Inter are preferred, with system fallbacks until approved local font files arrive. Builds never require a font service. Simplified Chinese uses `next/font/local` in `src/config/fonts.ts` with `src/assets/fonts/noto-sans-sc-cn.woff2`; its OFL license is preserved beside the font. This existing subset is not preloaded globally. Characters outside the subset use the configured system Chinese fallbacks. Verify glyph coverage when updating Chinese copy; approved replacement font files should use `next/font/local`.
 
 ## Asset placement and loading
 

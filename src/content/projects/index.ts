@@ -2,18 +2,33 @@ import { assets } from '@/assets/manifest';
 import type { Project } from '@/types/project';
 
 // Existing reference routes retain their publication gate until client names are cleared.
-const namedReferences: readonly Project[] = [
-  ['worthfind-travel-goods', 'PT. Worthfind Travel Goods'],
-  ['legend-packaging-indonesia', 'PT. Legend Packaging Indonesia'],
-  ['super-rich-indonesia', 'PT. Super Rich Indonesia'],
-].map(([slug, client]) => ({
+// Covers are matched to the profile photographs on pp. 49, 50 and 51.
+const namedReferences: readonly Project[] = (
+  [
+    [
+      'worthfind-travel-goods',
+      'PT. Worthfind Travel Goods',
+      { ...assets.hero, priority: 'normal' },
+    ],
+    [
+      'legend-packaging-indonesia',
+      'PT. Legend Packaging Indonesia',
+      assets.project,
+    ],
+    [
+      'super-rich-indonesia',
+      'PT. Super Rich Indonesia',
+      assets.factoryExterior,
+    ],
+  ] as const
+).map(([slug, client, cover]) => ({
   slug,
   client,
   location: null,
   category: null,
   featured: false,
   status: 'draft',
-  cover: assets.project,
+  cover,
   gallery: [],
   translations: {
     id: {
@@ -42,7 +57,7 @@ const documentedWork = (
       location: 'Klaten',
       category: 'industrial-construction',
       cover: assets.factoryExterior,
-      gallery: [assets.factoryExterior, assets.factoryInterior],
+      gallery: [assets.factoryExterior, assets.factoryKlatenInterior],
       translations: {
         id: {
           title: 'Pembangunan pabrik di Klaten',

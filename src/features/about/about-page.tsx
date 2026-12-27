@@ -18,7 +18,7 @@ import './about.css';
 export function AboutPage({ locale }: { locale: Locale }) {
   const d = getDictionary(locale);
   const t = d.supporting.about;
-  const hero = { ...assets.hero, priority: 'critical' } as const;
+  const hero = { ...assets.clientFactory, priority: 'critical' } as const;
   const heroSizes = '100vw';
   preloadCriticalImage(hero, heroSizes);
   const history = company.history
@@ -86,12 +86,12 @@ export function AboutPage({ locale }: { locale: Locale }) {
           <div className="about-story-layout">
             <div className="about-story-media">
               <EditorialImage
-                asset={assets.factoryExterior}
+                asset={assets.factoryFacadeDetail}
                 locale={locale}
                 sizes="(min-width: 1440px) 760px, (min-width: 900px) 56vw, 100vw"
               />
               <EditorialImage
-                asset={assets.commercialMayong}
+                asset={assets.factoryCanopy}
                 locale={locale}
                 sizes="(min-width: 1440px) 310px, (min-width: 900px) 26vw, 60vw"
                 className="about-story-detail"
@@ -169,8 +169,8 @@ export function AboutPage({ locale }: { locale: Locale }) {
                       asset={
                         entry.image ??
                         (index % 2
-                          ? assets.commercialMayong
-                          : assets.factoryInterior)
+                          ? assets.clientResidence
+                          : assets.constructionFrame)
                       }
                       locale={locale}
                       sizes={
@@ -248,7 +248,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
               <p>{t.fieldBody}</p>
             </div>
             <EditorialImage
-              asset={assets.factoryInterior}
+              asset={assets.siteActivity}
               locale={locale}
               sizes="(min-width: 1440px) 900px, (min-width: 900px) 68vw, 100vw"
             />
@@ -275,7 +275,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
             </TextLink>
           </div>
           <EditorialImage
-            asset={assets.factoryExterior}
+            asset={assets.factorySideCourtyard}
             locale={locale}
             sizes="(min-width: 1440px) 650px, (min-width: 900px) 48vw, 100vw"
           />

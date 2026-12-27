@@ -1,3 +1,8 @@
+/* Use installed fonts and system fallbacks until approved local Latin files arrive. */
+:root {
+  --font-manrope: 'Manrope', 'Avenir Next', 'Segoe UI', Arial, sans-serif;
+  --font-inter: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
 body {
   font-family: var(--font-inter);
   font-size: clamp(1rem, 1.25vw, 1.125rem);

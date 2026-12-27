@@ -21,7 +21,7 @@ import './expertise.css';
 export function ExpertisePage({ locale }: { locale: Locale }) {
   const d = getDictionary(locale);
   const t = d.supporting.expertise;
-  const hero = { ...assets.factoryInterior, priority: 'critical' } as const;
+  const hero = { ...assets.roofStructure, priority: 'critical' } as const;
   const heroSizes = '100vw';
   preloadCriticalImage(hero, heroSizes);
   const visible = services.filter((service) => service.status === 'verified');

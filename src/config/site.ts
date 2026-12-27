@@ -19,7 +19,7 @@ export const site = {
   // Official social account supplied in the design proposal.
   instagram: 'https://www.instagram.com/epbsconstruction/' as string | null,
   companyName: 'PT. Empat Putra Berlian Sejahtera',
-  description: 'EPBS — construction and development company profile.',
+  description: 'EPBS — construction and property development company profile.',
 } as const;
 
 // Public metadata must use the approved HTTPS origin, never a guessed domain.

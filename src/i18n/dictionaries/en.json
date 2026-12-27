@@ -11,9 +11,9 @@
   "skip": "Skip to content",
   "foundation": "Phase 01 · Development foundation",
   "hero": {
-    "eyebrow": "EPBS / Construction & Development",
-    "title": "Building Industry. Shaping Progress.",
-    "description": "EPBS brings construction experience to industrial facilities and commercial projects.",
+    "eyebrow": "EPBS / Construction and property development",
+    "title": "Construction & Property Development.",
+    "description": "EPBS works in construction and property development, with experience in factory construction, industrial facility expansion, and commercial shophouses.",
     "cta": "Explore Projects",
     "media": "EPBS industrial project documentation"
   },
@@ -23,16 +23,16 @@
       "description": "The story, foundation, and documented track record of PT. Empat Putra Berlian Sejahtera."
     },
     "expertise": {
-      "title": "What EPBS builds.",
-      "description": "Factory construction, factory expansion, and commercial buildings documented in the EPBS portfolio."
+      "title": "Construction and property development",
+      "description": "From factory construction and expansion to commercial buildings. Talk to EPBS about your property development partnership plans, too."
     },
     "projects": {
       "title": "Featured projects.",
       "description": "Documented industrial and commercial work from the EPBS portfolio."
     },
     "contact": {
-      "title": "Let’s discuss your project.",
-      "description": "Contact EPBS about industrial and commercial construction requirements."
+      "title": "Talk to us about construction and property.",
+      "description": "Contact EPBS for construction services, property development partnerships, or enquiries about opportunities to rent or buy property."
     }
   },
   "draft": "Draft · Unverified",
@@ -59,7 +59,7 @@
     "projectPreview": "Project preview"
   },
   "footer": {
-    "intro": "A construction and development company based in Mayong, Jepara, with documented experience across industrial facilities and commercial buildings.",
+    "intro": "EPBS works in construction and property development. Based in Mayong, Jepara, the company has experience in industrial facilities and commercial buildings.",
     "explore": "Explore",
     "contactPending": "Contact EPBS directly through the channels below.",
     "instagram": "Instagram",
@@ -102,16 +102,16 @@
       "pending": "Information awaiting approval",
       "pendingBody": "This section will be completed when verified content is supplied.",
       "development": "Development preview · Unverified content",
-      "ctaTitle": "Let’s discuss your project.",
-      "ctaBody": "Tell us what you want to build. EPBS is ready to discuss your industrial or commercial construction requirements.",
+      "ctaTitle": "Talk to us about construction and property.",
+      "ctaBody": "Contact EPBS for construction services, property development partnerships, or enquiries about opportunities to rent or buy property.",
       "ctaAction": "Contact EPBS",
       "viewAll": "View all projects",
       "viewProfile": "Company profile"
     },
     "about": {
       "title": "Inside EPBS",
-      "intro": "A construction and development company based in Mayong, Jepara, with documented work across industrial facilities and commercial buildings.",
-      "overviewBody": "Founded in 2018, PT. Empat Putra Berlian Sejahtera is a construction and development company from Mayong, Jepara. Its company profile records projects ranging from factory buildings and factory expansions to commercial shophouses.",
+      "intro": "A construction and property development company from Mayong, Jepara, with experience in industrial facilities and commercial buildings.",
+      "overviewBody": "Founded in 2018, PT. Empat Putra Berlian Sejahtera works in construction and property development. Its company profile records factory construction in Jepara and Klaten, factory expansion in Jepara, and commercial shophouses in Mayong.",
       "story": "Read our story",
       "vision": "Vision",
       "mission": "Mission",
@@ -125,18 +125,18 @@
       "foundation": "From the foundation",
       "experienceBody": "EPBS’s documented work spans Jepara and Klaten, including factory construction, factory expansion, and commercial buildings.",
       "field": "On the construction site",
-      "fieldBody": "The company profile documents factory construction and expansion work alongside photographs of completed industrial buildings.",
+      "fieldBody": "Site photography offers a look at construction activity. Explore the factory and commercial building projects in the EPBS portfolio, too.",
       "closing": "Explore what EPBS builds",
       "exploreExpertise": "View capabilities"
     },
     "expertise": {
-      "title": "What EPBS builds",
-      "intro": "Factory construction, factory expansion, and commercial buildings documented in the EPBS portfolio.",
-      "introductionBody": "Explore each area of work, from industrial facilities to commercial shophouses, along with the projects that document it.",
+      "title": "Construction and property development",
+      "intro": "From factory construction and expansion to commercial buildings. Talk to EPBS about your property development partnership plans, too.",
+      "introductionBody": "Explore EPBS’s industrial and commercial construction experience, or contact us to discuss a property development partnership.",
       "process": "Work process",
       "related": "Related projects",
       "scope": "Documented scope",
-      "capabilities": "Construction capabilities",
+      "capabilities": "EPBS business areas",
       "viewCapability": "View capability",
       "overview": "Capability overview",
       "relatedCapabilities": "Related capabilities"
@@ -165,8 +165,8 @@
       "galleryPreviewBody": "These architectural illustrations demonstrate gallery controls. They are not photographs of this project."
     },
     "contact": {
-      "title": "Let’s discuss your project.",
-      "intro": "Connect with EPBS through the contact channels below.",
+      "title": "Talk to us about construction and property.",
+      "intro": "Contact EPBS for construction services, property development partnerships, or enquiries about opportunities to rent or buy property.",
       "methods": "Contact methods",
       "telephone": "Telephone",
       "whatsapp": "WhatsApp",
@@ -177,7 +177,31 @@
       "social": "Social media",
       "instagram": "Instagram",
       "pending": "Verified contact information is being prepared.",
-      "developmentPending": "No approved contact data is configured for this method. No link is published."
+      "developmentPending": "No approved contact data is configured for this method. No link is published.",
+      "call": "Call",
+      "sendEmail": "Send Email",
+      "telephoneBody": "Reach EPBS through the office telephone number.",
+      "emailBody": "Send your questions or partnership plans by email.",
+      "mapTitle": "Google Maps",
+      "mapBody": "Open directions in Google Maps using the office address as your destination.",
+      "officePhoto": "Commercial buildings in Mayong, Jepara.",
+      "inquiryTitle": "What would you like to discuss?",
+      "inquiries": [
+        {
+          "title": "Construction services",
+          "body": "Tell us about your plans to build or expand industrial facilities and commercial buildings."
+        },
+        {
+          "title": "Property development partnerships",
+          "body": "Discuss your property development plans and potential collaboration with EPBS."
+        },
+        {
+          "title": "Rental or purchase enquiries",
+          "body": "Contact EPBS to ask about opportunities to rent or buy property."
+        }
+      ],
+      "instagramBody": "Visit the EPBS Instagram account.",
+      "viewInstagram": "View Instagram"
     }
   }
 }
